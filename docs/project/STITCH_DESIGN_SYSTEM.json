@@ -1,0 +1,1029 @@
+{
+  "id": 3,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\"projectId\":\"6704871488673740733\",\"sessionId\":\"10362853815790909355\",\"outputComponents\":[{\"designSystem\":{\"name\":\"assets/b71c10c6a52e4699b744fcf581893d85\",\"designSystem\":{\"displayName\":\"Obsidian Vault\",\"styleGuidelines\":\"## Brand & Style\\n\\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \\\"Fortified Intelligence\\\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\\n\\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \\\"Kasa\\\" (Vault) security.\\n\\n## Layout & Spacing\\n\\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\\n\\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \\\"Dosya\\\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \\n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\\n\\n## Elevation & Depth\\n\\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\\n\\n- **Base Layer:** Obsidian background (#0C1222).\\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \\\"Kasa\\\" items.\\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\\n\\n## Components\\n\\n### Buttons\\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \\n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\\n\\n### Cards (Kasa Kartları)\\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \\n- Padding must be exactly 24px (p-6).\\n\\n### Inputs (Giriş Alanları)\\n- Background: `#0C1222` (darker than the card surface).\\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\\n- Active State: Border changes to Sea Teal to signify \\\"Safe for input.\\\"\\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\\n\\n### Lists & Data Tables\\n- High-density rows (48px height).\\n- Use Sea Teal for \\\"Paylaşıldı\\\" (Shared) status and Coral Rose for \\\"Kilitli\\\" (Locked) or \\\"Uyarı\\\" (Alert) states.\\n- Hover state: `bg-white/5` with a `duration-200` transition.\\n\\n### Status Indicators\\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \\\"VaultForge Intelligence\\\" encryption.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#ff6b6b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#0d1323\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#2a3041\",\"inverse_primary\":\"#ae2f34\",\"inverse_surface\":\"#dde2f9\",\"on_background\":\"#dde2f9\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#68000f\",\"on_primary_container\":\"#6d0010\",\"on_primary_fixed\":\"#410006\",\"on_primary_fixed_variant\":\"#8c1520\",\"on_secondary\":\"#003734\",\"on_secondary_container\":\"#003532\",\"on_secondary_fixed\":\"#00201e\",\"on_secondary_fixed_variant\":\"#00504c\",\"on_surface\":\"#dde2f9\",\"on_surface_variant\":\"#e0bfbd\",\"on_tertiary\":\"#00228a\",\"on_tertiary_container\":\"#002490\",\"on_tertiary_fixed\":\"#001257\",\"on_tertiary_fixed_variant\":\"#0034c0\",\"outline\":\"#a78a88\",\"outline_variant\":\"#584140\",\"primary\":\"#ffb3b0\",\"primary_container\":\"#ff6b6b\",\"primary_fixed\":\"#ffdad8\",\"primary_fixed_dim\":\"#ffb3b0\",\"secondary\":\"#59dad1\",\"secondary_container\":\"#00a8a0\",\"secondary_fixed\":\"#79f6ed\",\"secondary_fixed_dim\":\"#59dad1\",\"surface\":\"#0d1323\",\"surface_bright\":\"#33394a\",\"surface_container\":\"#191f30\",\"surface_container_high\":\"#242a3b\",\"surface_container_highest\":\"#2f3446\",\"surface_container_low\":\"#151b2b\",\"surface_container_lowest\":\"#080e1d\",\"surface_dim\":\"#0d1323\",\"surface_tint\":\"#ffb3b0\",\"surface_variant\":\"#2f3446\",\"tertiary\":\"#b9c3ff\",\"tertiary_container\":\"#7e94ff\",\"tertiary_fixed\":\"#dde1ff\",\"tertiary_fixed_dim\":\"#b9c3ff\"},\"designMd\":\"---\\nname: Obsidian Vault\\ncolors:\\n  surface: '#0d1323'\\n  surface-dim: '#0d1323'\\n  surface-bright: '#33394a'\\n  surface-container-lowest: '#080e1d'\\n  surface-container-low: '#151b2b'\\n  surface-container: '#191f30'\\n  surface-container-high: '#242a3b'\\n  surface-container-highest: '#2f3446'\\n  on-surface: '#dde2f9'\\n  on-surface-variant: '#e0bfbd'\\n  inverse-surface: '#dde2f9'\\n  inverse-on-surface: '#2a3041'\\n  outline: '#a78a88'\\n  outline-variant: '#584140'\\n  surface-tint: '#ffb3b0'\\n  primary: '#ffb3b0'\\n  on-primary: '#68000f'\\n  primary-container: '#ff6b6b'\\n  on-primary-container: '#6d0010'\\n  inverse-primary: '#ae2f34'\\n  secondary: '#59dad1'\\n  on-secondary: '#003734'\\n  secondary-container: '#00a8a0'\\n  on-secondary-container: '#003532'\\n  tertiary: '#b9c3ff'\\n  on-tertiary: '#00228a'\\n  tertiary-container: '#7e94ff'\\n  on-tertiary-container: '#002490'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#ffdad8'\\n  primary-fixed-dim: '#ffb3b0'\\n  on-primary-fixed: '#410006'\\n  on-primary-fixed-variant: '#8c1520'\\n  secondary-fixed: '#79f6ed'\\n  secondary-fixed-dim: '#59dad1'\\n  on-secondary-fixed: '#00201e'\\n  on-secondary-fixed-variant: '#00504c'\\n  tertiary-fixed: '#dde1ff'\\n  tertiary-fixed-dim: '#b9c3ff'\\n  on-tertiary-fixed: '#001257'\\n  on-tertiary-fixed-variant: '#0034c0'\\n  background: '#0d1323'\\n  on-background: '#dde2f9'\\n  surface-variant: '#2f3446'\\ntypography:\\n  headline-xl:\\n    fontFamily: DM Sans\\n    fontSize: 40px\\n    fontWeight: '700'\\n    lineHeight: 48px\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '700'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: 32px\\n  body-lg:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  body-sm:\\n    fontFamily: DM Sans\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  mono-label:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 13px\\n    fontWeight: '500'\\n    lineHeight: 16px\\n    letterSpacing: 0.05em\\n  mono-data:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 24px\\n  gutter: 16px\\n  stack-sm: 8px\\n  stack-md: 16px\\n  stack-lg: 24px\\n---\\n\\n## Brand & Style\\n\\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \\\"Fortified Intelligence\\\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\\n\\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \\\"Kasa\\\" (Vault) security.\\n\\n## Colors\\n\\nThis design system utilizes a dark-first palette to create a high-focus environment.\\n\\n- **Background (Obsidian):** `#0C1222` serves as the foundation for the entire workspace.\\n- **Surface (Deep Slate):** `#162032` is used for containers, cards, and navigation bars, often with varying levels of opacity for glassmorphism.\\n- **Primary (Coral Rose):** `#FF6B6B` is reserved for high-priority actions, data sync indicators, and subtle glow effects.\\n- **Security/Success (Sea Teal):** `#20B2AA` indicates \\\"Güvenli\\\" (Secure) states, encryption status, and successful transfers.\\n- **Functional Accents:** Low-opacity white (#FFFFFF at 5-10%) is used for borders and dividers to maintain crispness without heavy visual weight.\\n\\n## Typography\\n\\nThe typography strategy balances modern approachability with technical rigor.\\n\\n- **Headings & UI Labels:** DM Sans provides a clean, geometric feel that remains legible in high-density Turkish text strings.\\n- **Technical Metrics:** IBM Plex Mono is used for all \\\"Veri\\\" (Data) displays, file sizes, encryption keys, and timestamp metrics to emphasize precision.\\n- **Text Alignment:** Favor left-aligned layouts for technical data readability. Use uppercase for `mono-label` roles to create a \\\"Dashboard\\\" feel.\\n\\n## Layout & Spacing\\n\\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\\n\\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \\\"Dosya\\\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \\n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\\n\\n## Elevation & Depth\\n\\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\\n\\n- **Base Layer:** Obsidian background (#0C1222).\\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \\\"Kasa\\\" items.\\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\\n\\n## Shapes\\n\\nThe shape language is structured and professional.\\n\\n- **Primary Radius:** `12px` (rounded-xl) is applied to all cards, modals, and primary containers.\\n- **Secondary Radius:** `8px` is used for inner elements like input fields and smaller buttons.\\n- **Interactive Elements:** Buttons and tags maintain the 8px radius to feel \\\"precise\\\" rather than \\\"bubbly.\\\"\\n- **Icons:** Use linear, 2px stroke icons to match the crisp border aesthetic.\\n\\n## Components\\n\\n### Buttons\\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \\n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\\n\\n### Cards (Kasa Kartları)\\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \\n- Padding must be exactly 24px (p-6).\\n\\n### Inputs (Giriş Alanları)\\n- Background: `#0C1222` (darker than the card surface).\\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\\n- Active State: Border changes to Sea Teal to signify \\\"Safe for input.\\\"\\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\\n\\n### Lists & Data Tables\\n- High-density rows (48px height).\\n- Use Sea Teal for \\\"Paylaşıldı\\\" (Shared) status and Coral Rose for \\\"Kilitli\\\" (Locked) or \\\"Uyarı\\\" (Alert) states.\\n- Hover state: `bg-white/5` with a `duration-200` transition.\\n\\n### Status Indicators\\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \\\"VaultForge Intelligence\\\" encryption.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#ff6b6b\",\"overrideSecondaryColor\":\"#20b2aa\",\"overrideTertiaryColor\":\"#4f6ef7\",\"overrideNeutralColor\":\"#0c1222\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"mono-data\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"mono-label\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"500\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"container-padding\":\"24px\",\"gutter\":\"16px\",\"stack-lg\":\"24px\",\"stack-md\":\"16px\",\"stack-sm\":\"8px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"design\":{\"screens\":[{\"screenshot\":{\"name\":\"projects/6704871488673740733/files/f71231639580430ca1b19359ce8501d9\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLs2e0kiU71QMjZqHs6qg3i6re_0p2bYUARHZ0HpYr6K-evyCp1XG99fy8FSxf592PPkRwn4_qCNjJKm7MPcJiII8MeD7UcjCo5ZPQ4_Jh3S-rsbCAFnbMDTLIUx_Js6izY9RX29RLw-uJrAETb_NvUqaRs-gKrVqGH0s2onTP6yzMpDyk1d_IXp4ksfNSzM1Fc48AynfY157A-spHZOGvgEywCqQ8T2tXKL4KppI_orJf4wQaJI5kIo3mQ\"},\"htmlCode\":{\"name\":\"projects/6704871488673740733/files/533a7d39c7394a5dbd79c9662d8bed24\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzAxM2QxMmU4ZjcwMTRiODJiOTAyMmIxZDFhYzUzYzQ1EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2NzA0ODcxNDg4NjczNzQwNzMz&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"2760701fc47f4dce8436eac9f2808e2f\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2048\",\"title\":\"VaultForge Analytics Dashboard\",\"prompt\":\"PAGE 2 — METRICS DASHBOARD:\\n- Permission Exposure Heatmap: A large grid-cols-12 grid displaying vault/file exposure. Colors ranging from Sea Teal (#20B2AA - Safe) to Coral Rose (#FF6B6B - High Risk).\\n- Over-share Score Charts: Trend lines showing security risk over time.\\n- Share Cascade Radar: A radial graph visualization showing how a share revocation impacts the entire permission chain.\\n- Stats Grid: KPIs for 'Access Overload', 'Active Share Links', and 'Revocation Impact'.\\n- Badges: Enterprise/Pro badges for monetization tiers.\\n- Typography: IBM Plex Mono for all numeric data and technical logs.\\n- Copy: Turkish (e.g., 'Erişim Analizi', 'Paylaşım Isı Haritası', 'Risk Skoru').\",\"name\":\"projects/6704871488673740733/screens/2760701fc47f4dce8436eac9f2808e2f\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#ff6b6b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#0d1323\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#2a3041\",\"inverse_primary\":\"#ae2f34\",\"inverse_surface\":\"#dde2f9\",\"on_background\":\"#dde2f9\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#68000f\",\"on_primary_container\":\"#6d0010\",\"on_primary_fixed\":\"#410006\",\"on_primary_fixed_variant\":\"#8c1520\",\"on_secondary\":\"#003734\",\"on_secondary_container\":\"#003532\",\"on_secondary_fixed\":\"#00201e\",\"on_secondary_fixed_variant\":\"#00504c\",\"on_surface\":\"#dde2f9\",\"on_surface_variant\":\"#e0bfbd\",\"on_tertiary\":\"#00228a\",\"on_tertiary_container\":\"#002490\",\"on_tertiary_fixed\":\"#001257\",\"on_tertiary_fixed_variant\":\"#0034c0\",\"outline\":\"#a78a88\",\"outline_variant\":\"#584140\",\"primary\":\"#ffb3b0\",\"primary_container\":\"#ff6b6b\",\"primary_fixed\":\"#ffdad8\",\"primary_fixed_dim\":\"#ffb3b0\",\"secondary\":\"#59dad1\",\"secondary_container\":\"#00a8a0\",\"secondary_fixed\":\"#79f6ed\",\"secondary_fixed_dim\":\"#59dad1\",\"surface\":\"#0d1323\",\"surface_bright\":\"#33394a\",\"surface_container\":\"#191f30\",\"surface_container_high\":\"#242a3b\",\"surface_container_highest\":\"#2f3446\",\"surface_container_low\":\"#151b2b\",\"surface_container_lowest\":\"#080e1d\",\"surface_dim\":\"#0d1323\",\"surface_tint\":\"#ffb3b0\",\"surface_variant\":\"#2f3446\",\"tertiary\":\"#b9c3ff\",\"tertiary_container\":\"#7e94ff\",\"tertiary_fixed\":\"#dde1ff\",\"tertiary_fixed_dim\":\"#b9c3ff\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#ff6b6b\",\"overrideSecondaryColor\":\"#20b2aa\",\"overrideTertiaryColor\":\"#4f6ef7\",\"overrideNeutralColor\":\"#0c1222\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"mono-data\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"mono-label\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"500\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"container-padding\":\"24px\",\"gutter\":\"16px\",\"stack-lg\":\"24px\",\"stack-md\":\"16px\",\"stack-sm\":\"8px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/b71c10c6a52e4699b744fcf581893d85\",\"designSystem\":{\"displayName\":\"Obsidian Vault\",\"styleGuidelines\":\"## Brand & Style\\n\\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \\\"Fortified Intelligence\\\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\\n\\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \\\"Kasa\\\" (Vault) security.\\n\\n## Layout & Spacing\\n\\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\\n\\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \\\"Dosya\\\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \\n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\\n\\n## Elevation & Depth\\n\\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\\n\\n- **Base Layer:** Obsidian background (#0C1222).\\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \\\"Kasa\\\" items.\\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\\n\\n## Components\\n\\n### Buttons\\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \\n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\\n\\n### Cards (Kasa Kartları)\\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \\n- Padding must be exactly 24px (p-6).\\n\\n### Inputs (Giriş Alanları)\\n- Background: `#0C1222` (darker than the card surface).\\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\\n- Active State: Border changes to Sea Teal to signify \\\"Safe for input.\\\"\\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\\n\\n### Lists & Data Tables\\n- High-density rows (48px height).\\n- Use Sea Teal for \\\"Paylaşıldı\\\" (Shared) status and Coral Rose for \\\"Kilitli\\\" (Locked) or \\\"Uyarı\\\" (Alert) states.\\n- Hover state: `bg-white/5` with a `duration-200` transition.\\n\\n### Status Indicators\\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \\\"VaultForge Intelligence\\\" encryption.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#ff6b6b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#0d1323\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#2a3041\",\"inverse_primary\":\"#ae2f34\",\"inverse_surface\":\"#dde2f9\",\"on_background\":\"#dde2f9\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#68000f\",\"on_primary_container\":\"#6d0010\",\"on_primary_fixed\":\"#410006\",\"on_primary_fixed_variant\":\"#8c1520\",\"on_secondary\":\"#003734\",\"on_secondary_container\":\"#003532\",\"on_secondary_fixed\":\"#00201e\",\"on_secondary_fixed_variant\":\"#00504c\",\"on_surface\":\"#dde2f9\",\"on_surface_variant\":\"#e0bfbd\",\"on_tertiary\":\"#00228a\",\"on_tertiary_container\":\"#002490\",\"on_tertiary_fixed\":\"#001257\",\"on_tertiary_fixed_variant\":\"#0034c0\",\"outline\":\"#a78a88\",\"outline_variant\":\"#584140\",\"primary\":\"#ffb3b0\",\"primary_container\":\"#ff6b6b\",\"primary_fixed\":\"#ffdad8\",\"primary_fixed_dim\":\"#ffb3b0\",\"secondary\":\"#59dad1\",\"secondary_container\":\"#00a8a0\",\"secondary_fixed\":\"#79f6ed\",\"secondary_fixed_dim\":\"#59dad1\",\"surface\":\"#0d1323\",\"surface_bright\":\"#33394a\",\"surface_container\":\"#191f30\",\"surface_container_high\":\"#242a3b\",\"surface_container_highest\":\"#2f3446\",\"surface_container_low\":\"#151b2b\",\"surface_container_lowest\":\"#080e1d\",\"surface_dim\":\"#0d1323\",\"surface_tint\":\"#ffb3b0\",\"surface_variant\":\"#2f3446\",\"tertiary\":\"#b9c3ff\",\"tertiary_container\":\"#7e94ff\",\"tertiary_fixed\":\"#dde1ff\",\"tertiary_fixed_dim\":\"#b9c3ff\"},\"designMd\":\"---\\nname: Obsidian Vault\\ncolors:\\n  surface: '#0d1323'\\n  surface-dim: '#0d1323'\\n  surface-bright: '#33394a'\\n  surface-container-lowest: '#080e1d'\\n  surface-container-low: '#151b2b'\\n  surface-container: '#191f30'\\n  surface-container-high: '#242a3b'\\n  surface-container-highest: '#2f3446'\\n  on-surface: '#dde2f9'\\n  on-surface-variant: '#e0bfbd'\\n  inverse-surface: '#dde2f9'\\n  inverse-on-surface: '#2a3041'\\n  outline: '#a78a88'\\n  outline-variant: '#584140'\\n  surface-tint: '#ffb3b0'\\n  primary: '#ffb3b0'\\n  on-primary: '#68000f'\\n  primary-container: '#ff6b6b'\\n  on-primary-container: '#6d0010'\\n  inverse-primary: '#ae2f34'\\n  secondary: '#59dad1'\\n  on-secondary: '#003734'\\n  secondary-container: '#00a8a0'\\n  on-secondary-container: '#003532'\\n  tertiary: '#b9c3ff'\\n  on-tertiary: '#00228a'\\n  tertiary-container: '#7e94ff'\\n  on-tertiary-container: '#002490'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#ffdad8'\\n  primary-fixed-dim: '#ffb3b0'\\n  on-primary-fixed: '#410006'\\n  on-primary-fixed-variant: '#8c1520'\\n  secondary-fixed: '#79f6ed'\\n  secondary-fixed-dim: '#59dad1'\\n  on-secondary-fixed: '#00201e'\\n  on-secondary-fixed-variant: '#00504c'\\n  tertiary-fixed: '#dde1ff'\\n  tertiary-fixed-dim: '#b9c3ff'\\n  on-tertiary-fixed: '#001257'\\n  on-tertiary-fixed-variant: '#0034c0'\\n  background: '#0d1323'\\n  on-background: '#dde2f9'\\n  surface-variant: '#2f3446'\\ntypography:\\n  headline-xl:\\n    fontFamily: DM Sans\\n    fontSize: 40px\\n    fontWeight: '700'\\n    lineHeight: 48px\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '700'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: 32px\\n  body-lg:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  body-sm:\\n    fontFamily: DM Sans\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  mono-label:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 13px\\n    fontWeight: '500'\\n    lineHeight: 16px\\n    letterSpacing: 0.05em\\n  mono-data:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 24px\\n  gutter: 16px\\n  stack-sm: 8px\\n  stack-md: 16px\\n  stack-lg: 24px\\n---\\n\\n## Brand & Style\\n\\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \\\"Fortified Intelligence\\\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\\n\\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \\\"Kasa\\\" (Vault) security.\\n\\n## Colors\\n\\nThis design system utilizes a dark-first palette to create a high-focus environment.\\n\\n- **Background (Obsidian):** `#0C1222` serves as the foundation for the entire workspace.\\n- **Surface (Deep Slate):** `#162032` is used for containers, cards, and navigation bars, often with varying levels of opacity for glassmorphism.\\n- **Primary (Coral Rose):** `#FF6B6B` is reserved for high-priority actions, data sync indicators, and subtle glow effects.\\n- **Security/Success (Sea Teal):** `#20B2AA` indicates \\\"Güvenli\\\" (Secure) states, encryption status, and successful transfers.\\n- **Functional Accents:** Low-opacity white (#FFFFFF at 5-10%) is used for borders and dividers to maintain crispness without heavy visual weight.\\n\\n## Typography\\n\\nThe typography strategy balances modern approachability with technical rigor.\\n\\n- **Headings & UI Labels:** DM Sans provides a clean, geometric feel that remains legible in high-density Turkish text strings.\\n- **Technical Metrics:** IBM Plex Mono is used for all \\\"Veri\\\" (Data) displays, file sizes, encryption keys, and timestamp metrics to emphasize precision.\\n- **Text Alignment:** Favor left-aligned layouts for technical data readability. Use uppercase for `mono-label` roles to create a \\\"Dashboard\\\" feel.\\n\\n## Layout & Spacing\\n\\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\\n\\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \\\"Dosya\\\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \\n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\\n\\n## Elevation & Depth\\n\\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\\n\\n- **Base Layer:** Obsidian background (#0C1222).\\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \\\"Kasa\\\" items.\\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\\n\\n## Shapes\\n\\nThe shape language is structured and professional.\\n\\n- **Primary Radius:** `12px` (rounded-xl) is applied to all cards, modals, and primary containers.\\n- **Secondary Radius:** `8px` is used for inner elements like input fields and smaller buttons.\\n- **Interactive Elements:** Buttons and tags maintain the 8px radius to feel \\\"precise\\\" rather than \\\"bubbly.\\\"\\n- **Icons:** Use linear, 2px stroke icons to match the crisp border aesthetic.\\n\\n## Components\\n\\n### Buttons\\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \\n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\\n\\n### Cards (Kasa Kartları)\\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \\n- Padding must be exactly 24px (p-6).\\n\\n### Inputs (Giriş Alanları)\\n- Background: `#0C1222` (darker than the card surface).\\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\\n- Active State: Border changes to Sea Teal to signify \\\"Safe for input.\\\"\\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\\n\\n### Lists & Data Tables\\n- High-density rows (48px height).\\n- Use Sea Teal for \\\"Paylaşıldı\\\" (Shared) status and Coral Rose for \\\"Kilitli\\\" (Locked) or \\\"Uyarı\\\" (Alert) states.\\n- Hover state: `bg-white/5` with a `duration-200` transition.\\n\\n### Status Indicators\\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \\\"VaultForge Intelligence\\\" encryption.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#ff6b6b\",\"overrideSecondaryColor\":\"#20b2aa\",\"overrideTertiaryColor\":\"#4f6ef7\",\"overrideNeutralColor\":\"#0c1222\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"mono-data\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"mono-label\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"500\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"container-padding\":\"24px\",\"gutter\":\"16px\",\"stack-lg\":\"24px\",\"stack-md\":\"16px\",\"stack-sm\":\"8px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"screenshot\":{\"name\":\"projects/6704871488673740733/files/1103437994df43878f0528b88722fa0f\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLvYfj9ZOV14DKgl7t7IIKKDmc_wsvc6ehoKrZSyHPOEAvFEIY7QtvOCNgbQsFV4AaSrUrfcRbNFPEPL-1oiJsUNs-WAdxUHqQMCTV84M1kBaLvipiYoPunxdsMPcAw2a5AV3Mjint0t2yL2s2rCWX8MLa8XO8zaSGGHK3xAmeaLYQN8BErnk5_AZ2mzZeSeN-MBgKbW3jA_y8XJs4floFCbuEnOTD1avGJmGFcMdP0iCPKGDa2gd9q-LZw\"},\"htmlCode\":{\"name\":\"projects/6704871488673740733/files/3447cec91d6c40458f67ba6fa5bf6b1f\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzYzMmYyYTVhNTIzYTQyMDI4NzhiZWZjNTFhMDhjMTI5EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2NzA0ODcxNDg4NjczNzQwNzMz&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"a0c5ac497cf7474a8f1d723a1f4c4d48\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2048\",\"title\":\"VaultForge Workspace\",\"prompt\":\"PAGE 1 — MAIN WORKSPACE: \\n- Center panel: File vault list with high-density rows. Columns: Dosya Adı, Sahibi, Boyut, Son Değişiklik, Güvenlik Skoru.\\n- Version Inspector Drawer (Right): Shows version collision chips, version history, and collision resolution options.\\n- Sync Conflict Inbox: A section with conflict severity badges (Critical/Warning/Info), duplicate file indicators, and an auto-merge suggestion panel.\\n- Style: Glassmorphism surfaces on #0C1222 obsidian background. Coral Rose #FF6B6B glow on active items. \\n- Layout: SideNavBar on left, center content, right drawer.\\n- Copy: Turkish (e.g., 'Kasa Merkezi', 'Sürüm Denetçisi', 'Çakışma Çözümü').\",\"name\":\"projects/6704871488673740733/screens/a0c5ac497cf7474a8f1d723a1f4c4d48\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#ff6b6b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#0d1323\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#2a3041\",\"inverse_primary\":\"#ae2f34\",\"inverse_surface\":\"#dde2f9\",\"on_background\":\"#dde2f9\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#68000f\",\"on_primary_container\":\"#6d0010\",\"on_primary_fixed\":\"#410006\",\"on_primary_fixed_variant\":\"#8c1520\",\"on_secondary\":\"#003734\",\"on_secondary_container\":\"#003532\",\"on_secondary_fixed\":\"#00201e\",\"on_secondary_fixed_variant\":\"#00504c\",\"on_surface\":\"#dde2f9\",\"on_surface_variant\":\"#e0bfbd\",\"on_tertiary\":\"#00228a\",\"on_tertiary_container\":\"#002490\",\"on_tertiary_fixed\":\"#001257\",\"on_tertiary_fixed_variant\":\"#0034c0\",\"outline\":\"#a78a88\",\"outline_variant\":\"#584140\",\"primary\":\"#ffb3b0\",\"primary_container\":\"#ff6b6b\",\"primary_fixed\":\"#ffdad8\",\"primary_fixed_dim\":\"#ffb3b0\",\"secondary\":\"#59dad1\",\"secondary_container\":\"#00a8a0\",\"secondary_fixed\":\"#79f6ed\",\"secondary_fixed_dim\":\"#59dad1\",\"surface\":\"#0d1323\",\"surface_bright\":\"#33394a\",\"surface_container\":\"#191f30\",\"surface_container_high\":\"#242a3b\",\"surface_container_highest\":\"#2f3446\",\"surface_container_low\":\"#151b2b\",\"surface_container_lowest\":\"#080e1d\",\"surface_dim\":\"#0d1323\",\"surface_tint\":\"#ffb3b0\",\"surface_variant\":\"#2f3446\",\"tertiary\":\"#b9c3ff\",\"tertiary_container\":\"#7e94ff\",\"tertiary_fixed\":\"#dde1ff\",\"tertiary_fixed_dim\":\"#b9c3ff\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#ff6b6b\",\"overrideSecondaryColor\":\"#20b2aa\",\"overrideTertiaryColor\":\"#4f6ef7\",\"overrideNeutralColor\":\"#0c1222\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"mono-data\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"mono-label\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"500\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"container-padding\":\"24px\",\"gutter\":\"16px\",\"stack-lg\":\"24px\",\"stack-md\":\"16px\",\"stack-sm\":\"8px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/b71c10c6a52e4699b744fcf581893d85\",\"designSystem\":{\"displayName\":\"Obsidian Vault\",\"styleGuidelines\":\"## Brand & Style\\n\\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \\\"Fortified Intelligence\\\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\\n\\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \\\"Kasa\\\" (Vault) security.\\n\\n## Layout & Spacing\\n\\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\\n\\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \\\"Dosya\\\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \\n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\\n\\n## Elevation & Depth\\n\\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\\n\\n- **Base Layer:** Obsidian background (#0C1222).\\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \\\"Kasa\\\" items.\\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\\n\\n## Components\\n\\n### Buttons\\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \\n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\\n\\n### Cards (Kasa Kartları)\\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \\n- Padding must be exactly 24px (p-6).\\n\\n### Inputs (Giriş Alanları)\\n- Background: `#0C1222` (darker than the card surface).\\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\\n- Active State: Border changes to Sea Teal to signify \\\"Safe for input.\\\"\\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\\n\\n### Lists & Data Tables\\n- High-density rows (48px height).\\n- Use Sea Teal for \\\"Paylaşıldı\\\" (Shared) status and Coral Rose for \\\"Kilitli\\\" (Locked) or \\\"Uyarı\\\" (Alert) states.\\n- Hover state: `bg-white/5` with a `duration-200` transition.\\n\\n### Status Indicators\\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \\\"VaultForge Intelligence\\\" encryption.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#ff6b6b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#0d1323\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#2a3041\",\"inverse_primary\":\"#ae2f34\",\"inverse_surface\":\"#dde2f9\",\"on_background\":\"#dde2f9\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#68000f\",\"on_primary_container\":\"#6d0010\",\"on_primary_fixed\":\"#410006\",\"on_primary_fixed_variant\":\"#8c1520\",\"on_secondary\":\"#003734\",\"on_secondary_container\":\"#003532\",\"on_secondary_fixed\":\"#00201e\",\"on_secondary_fixed_variant\":\"#00504c\",\"on_surface\":\"#dde2f9\",\"on_surface_variant\":\"#e0bfbd\",\"on_tertiary\":\"#00228a\",\"on_tertiary_container\":\"#002490\",\"on_tertiary_fixed\":\"#001257\",\"on_tertiary_fixed_variant\":\"#0034c0\",\"outline\":\"#a78a88\",\"outline_variant\":\"#584140\",\"primary\":\"#ffb3b0\",\"primary_container\":\"#ff6b6b\",\"primary_fixed\":\"#ffdad8\",\"primary_fixed_dim\":\"#ffb3b0\",\"secondary\":\"#59dad1\",\"secondary_container\":\"#00a8a0\",\"secondary_fixed\":\"#79f6ed\",\"secondary_fixed_dim\":\"#59dad1\",\"surface\":\"#0d1323\",\"surface_bright\":\"#33394a\",\"surface_container\":\"#191f30\",\"surface_container_high\":\"#242a3b\",\"surface_container_highest\":\"#2f3446\",\"surface_container_low\":\"#151b2b\",\"surface_container_lowest\":\"#080e1d\",\"surface_dim\":\"#0d1323\",\"surface_tint\":\"#ffb3b0\",\"surface_variant\":\"#2f3446\",\"tertiary\":\"#b9c3ff\",\"tertiary_container\":\"#7e94ff\",\"tertiary_fixed\":\"#dde1ff\",\"tertiary_fixed_dim\":\"#b9c3ff\"},\"designMd\":\"---\\nname: Obsidian Vault\\ncolors:\\n  surface: '#0d1323'\\n  surface-dim: '#0d1323'\\n  surface-bright: '#33394a'\\n  surface-container-lowest: '#080e1d'\\n  surface-container-low: '#151b2b'\\n  surface-container: '#191f30'\\n  surface-container-high: '#242a3b'\\n  surface-container-highest: '#2f3446'\\n  on-surface: '#dde2f9'\\n  on-surface-variant: '#e0bfbd'\\n  inverse-surface: '#dde2f9'\\n  inverse-on-surface: '#2a3041'\\n  outline: '#a78a88'\\n  outline-variant: '#584140'\\n  surface-tint: '#ffb3b0'\\n  primary: '#ffb3b0'\\n  on-primary: '#68000f'\\n  primary-container: '#ff6b6b'\\n  on-primary-container: '#6d0010'\\n  inverse-primary: '#ae2f34'\\n  secondary: '#59dad1'\\n  on-secondary: '#003734'\\n  secondary-container: '#00a8a0'\\n  on-secondary-container: '#003532'\\n  tertiary: '#b9c3ff'\\n  on-tertiary: '#00228a'\\n  tertiary-container: '#7e94ff'\\n  on-tertiary-container: '#002490'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#ffdad8'\\n  primary-fixed-dim: '#ffb3b0'\\n  on-primary-fixed: '#410006'\\n  on-primary-fixed-variant: '#8c1520'\\n  secondary-fixed: '#79f6ed'\\n  secondary-fixed-dim: '#59dad1'\\n  on-secondary-fixed: '#00201e'\\n  on-secondary-fixed-variant: '#00504c'\\n  tertiary-fixed: '#dde1ff'\\n  tertiary-fixed-dim: '#b9c3ff'\\n  on-tertiary-fixed: '#001257'\\n  on-tertiary-fixed-variant: '#0034c0'\\n  background: '#0d1323'\\n  on-background: '#dde2f9'\\n  surface-variant: '#2f3446'\\ntypography:\\n  headline-xl:\\n    fontFamily: DM Sans\\n    fontSize: 40px\\n    fontWeight: '700'\\n    lineHeight: 48px\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '700'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: 32px\\n  body-lg:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  body-sm:\\n    fontFamily: DM Sans\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  mono-label:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 13px\\n    fontWeight: '500'\\n    lineHeight: 16px\\n    letterSpacing: 0.05em\\n  mono-data:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 24px\\n  gutter: 16px\\n  stack-sm: 8px\\n  stack-md: 16px\\n  stack-lg: 24px\\n---\\n\\n## Brand & Style\\n\\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \\\"Fortified Intelligence\\\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\\n\\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \\\"Kasa\\\" (Vault) security.\\n\\n## Colors\\n\\nThis design system utilizes a dark-first palette to create a high-focus environment.\\n\\n- **Background (Obsidian):** `#0C1222` serves as the foundation for the entire workspace.\\n- **Surface (Deep Slate):** `#162032` is used for containers, cards, and navigation bars, often with varying levels of opacity for glassmorphism.\\n- **Primary (Coral Rose):** `#FF6B6B` is reserved for high-priority actions, data sync indicators, and subtle glow effects.\\n- **Security/Success (Sea Teal):** `#20B2AA` indicates \\\"Güvenli\\\" (Secure) states, encryption status, and successful transfers.\\n- **Functional Accents:** Low-opacity white (#FFFFFF at 5-10%) is used for borders and dividers to maintain crispness without heavy visual weight.\\n\\n## Typography\\n\\nThe typography strategy balances modern approachability with technical rigor.\\n\\n- **Headings & UI Labels:** DM Sans provides a clean, geometric feel that remains legible in high-density Turkish text strings.\\n- **Technical Metrics:** IBM Plex Mono is used for all \\\"Veri\\\" (Data) displays, file sizes, encryption keys, and timestamp metrics to emphasize precision.\\n- **Text Alignment:** Favor left-aligned layouts for technical data readability. Use uppercase for `mono-label` roles to create a \\\"Dashboard\\\" feel.\\n\\n## Layout & Spacing\\n\\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\\n\\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \\\"Dosya\\\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \\n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\\n\\n## Elevation & Depth\\n\\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\\n\\n- **Base Layer:** Obsidian background (#0C1222).\\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \\\"Kasa\\\" items.\\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\\n\\n## Shapes\\n\\nThe shape language is structured and professional.\\n\\n- **Primary Radius:** `12px` (rounded-xl) is applied to all cards, modals, and primary containers.\\n- **Secondary Radius:** `8px` is used for inner elements like input fields and smaller buttons.\\n- **Interactive Elements:** Buttons and tags maintain the 8px radius to feel \\\"precise\\\" rather than \\\"bubbly.\\\"\\n- **Icons:** Use linear, 2px stroke icons to match the crisp border aesthetic.\\n\\n## Components\\n\\n### Buttons\\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \\n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\\n\\n### Cards (Kasa Kartları)\\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \\n- Padding must be exactly 24px (p-6).\\n\\n### Inputs (Giriş Alanları)\\n- Background: `#0C1222` (darker than the card surface).\\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\\n- Active State: Border changes to Sea Teal to signify \\\"Safe for input.\\\"\\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\\n\\n### Lists & Data Tables\\n- High-density rows (48px height).\\n- Use Sea Teal for \\\"Paylaşıldı\\\" (Shared) status and Coral Rose for \\\"Kilitli\\\" (Locked) or \\\"Uyarı\\\" (Alert) states.\\n- Hover state: `bg-white/5` with a `duration-200` transition.\\n\\n### Status Indicators\\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \\\"VaultForge Intelligence\\\" encryption.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#ff6b6b\",\"overrideSecondaryColor\":\"#20b2aa\",\"overrideTertiaryColor\":\"#4f6ef7\",\"overrideNeutralColor\":\"#0c1222\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"mono-data\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"mono-label\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"500\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"container-padding\":\"24px\",\"gutter\":\"16px\",\"stack-lg\":\"24px\",\"stack-md\":\"16px\",\"stack-sm\":\"8px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"screenshot\":{\"name\":\"projects/6704871488673740733/files/92593f49fe1f4c64809cf576334267aa\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLuVj6qaJ4BPPWhLXfOwCqP-t9hE4y42P5q3sDtF1QEtlr6oNYtXQUz59w7bu7PC7QHq3POcHHez5c93zvdnSCTAna_TKvoQmCpirHbt8-b1VwZg521X2-cM-VHbvxvkHCaHDpl69iPWjY_VbqCP4m7UteluZUnAFCeJWaWPjMmn_JtIgNGSmBaHGJK32GZkCIXMonxgvW18ZWvD5YJgwqc7fwn9huU3Ryy4DrJPtTO-LkvJPTagQivUGg\"},\"htmlCode\":{\"name\":\"projects/6704871488673740733/files/fa2b575bc4564bb7ac08353159ee7d0f\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzA0ZDAyZjQwNTFmYjRhZWFiMGMzMjU4NzBiZGIxNGZhEgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2NzA0ODcxNDg4NjczNzQwNzMz&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"dd3d57673a33483e9312e7cf0f104a2b\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2048\",\"title\":\"VaultForge Settings & Team\",\"prompt\":\"PAGE 3 — TEAM & SETTINGS PANEL:\\n- User Management: A grid-cols-12 table of team members with granular permission toggles and billing status.\\n- API Key Matrix: Section for generating and revoking security keys with 'Access Overload' warnings.\\n- Billing & Plan: Visualization of the current tier (Enterprise) and usage metrics.\\n- Style: Deep Slate cards with p-6 padding and rounded-xl corners. \\n- Copy: Turkish (e.g., 'Ekip Yönetimi', 'API Anahtarları', 'Faturalandırma').\",\"name\":\"projects/6704871488673740733/screens/dd3d57673a33483e9312e7cf0f104a2b\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#ff6b6b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#0d1323\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#2a3041\",\"inverse_primary\":\"#ae2f34\",\"inverse_surface\":\"#dde2f9\",\"on_background\":\"#dde2f9\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#68000f\",\"on_primary_container\":\"#6d0010\",\"on_primary_fixed\":\"#410006\",\"on_primary_fixed_variant\":\"#8c1520\",\"on_secondary\":\"#003734\",\"on_secondary_container\":\"#003532\",\"on_secondary_fixed\":\"#00201e\",\"on_secondary_fixed_variant\":\"#00504c\",\"on_surface\":\"#dde2f9\",\"on_surface_variant\":\"#e0bfbd\",\"on_tertiary\":\"#00228a\",\"on_tertiary_container\":\"#002490\",\"on_tertiary_fixed\":\"#001257\",\"on_tertiary_fixed_variant\":\"#0034c0\",\"outline\":\"#a78a88\",\"outline_variant\":\"#584140\",\"primary\":\"#ffb3b0\",\"primary_container\":\"#ff6b6b\",\"primary_fixed\":\"#ffdad8\",\"primary_fixed_dim\":\"#ffb3b0\",\"secondary\":\"#59dad1\",\"secondary_container\":\"#00a8a0\",\"secondary_fixed\":\"#79f6ed\",\"secondary_fixed_dim\":\"#59dad1\",\"surface\":\"#0d1323\",\"surface_bright\":\"#33394a\",\"surface_container\":\"#191f30\",\"surface_container_high\":\"#242a3b\",\"surface_container_highest\":\"#2f3446\",\"surface_container_low\":\"#151b2b\",\"surface_container_lowest\":\"#080e1d\",\"surface_dim\":\"#0d1323\",\"surface_tint\":\"#ffb3b0\",\"surface_variant\":\"#2f3446\",\"tertiary\":\"#b9c3ff\",\"tertiary_container\":\"#7e94ff\",\"tertiary_fixed\":\"#dde1ff\",\"tertiary_fixed_dim\":\"#b9c3ff\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#ff6b6b\",\"overrideSecondaryColor\":\"#20b2aa\",\"overrideTertiaryColor\":\"#4f6ef7\",\"overrideNeutralColor\":\"#0c1222\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"mono-data\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"mono-label\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"500\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"container-padding\":\"24px\",\"gutter\":\"16px\",\"stack-lg\":\"24px\",\"stack-md\":\"16px\",\"stack-sm\":\"8px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/b71c10c6a52e4699b744fcf581893d85\",\"designSystem\":{\"displayName\":\"Obsidian Vault\",\"styleGuidelines\":\"## Brand & Style\\n\\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \\\"Fortified Intelligence\\\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\\n\\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \\\"Kasa\\\" (Vault) security.\\n\\n## Layout & Spacing\\n\\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\\n\\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \\\"Dosya\\\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \\n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\\n\\n## Elevation & Depth\\n\\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\\n\\n- **Base Layer:** Obsidian background (#0C1222).\\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \\\"Kasa\\\" items.\\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\\n\\n## Components\\n\\n### Buttons\\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \\n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\\n\\n### Cards (Kasa Kartları)\\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \\n- Padding must be exactly 24px (p-6).\\n\\n### Inputs (Giriş Alanları)\\n- Background: `#0C1222` (darker than the card surface).\\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\\n- Active State: Border changes to Sea Teal to signify \\\"Safe for input.\\\"\\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\\n\\n### Lists & Data Tables\\n- High-density rows (48px height).\\n- Use Sea Teal for \\\"Paylaşıldı\\\" (Shared) status and Coral Rose for \\\"Kilitli\\\" (Locked) or \\\"Uyarı\\\" (Alert) states.\\n- Hover state: `bg-white/5` with a `duration-200` transition.\\n\\n### Status Indicators\\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \\\"VaultForge Intelligence\\\" encryption.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#ff6b6b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#0d1323\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#2a3041\",\"inverse_primary\":\"#ae2f34\",\"inverse_surface\":\"#dde2f9\",\"on_background\":\"#dde2f9\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#68000f\",\"on_primary_container\":\"#6d0010\",\"on_primary_fixed\":\"#410006\",\"on_primary_fixed_variant\":\"#8c1520\",\"on_secondary\":\"#003734\",\"on_secondary_container\":\"#003532\",\"on_secondary_fixed\":\"#00201e\",\"on_secondary_fixed_variant\":\"#00504c\",\"on_surface\":\"#dde2f9\",\"on_surface_variant\":\"#e0bfbd\",\"on_tertiary\":\"#00228a\",\"on_tertiary_container\":\"#002490\",\"on_tertiary_fixed\":\"#001257\",\"on_tertiary_fixed_variant\":\"#0034c0\",\"outline\":\"#a78a88\",\"outline_variant\":\"#584140\",\"primary\":\"#ffb3b0\",\"primary_container\":\"#ff6b6b\",\"primary_fixed\":\"#ffdad8\",\"primary_fixed_dim\":\"#ffb3b0\",\"secondary\":\"#59dad1\",\"secondary_container\":\"#00a8a0\",\"secondary_fixed\":\"#79f6ed\",\"secondary_fixed_dim\":\"#59dad1\",\"surface\":\"#0d1323\",\"surface_bright\":\"#33394a\",\"surface_container\":\"#191f30\",\"surface_container_high\":\"#242a3b\",\"surface_container_highest\":\"#2f3446\",\"surface_container_low\":\"#151b2b\",\"surface_container_lowest\":\"#080e1d\",\"surface_dim\":\"#0d1323\",\"surface_tint\":\"#ffb3b0\",\"surface_variant\":\"#2f3446\",\"tertiary\":\"#b9c3ff\",\"tertiary_container\":\"#7e94ff\",\"tertiary_fixed\":\"#dde1ff\",\"tertiary_fixed_dim\":\"#b9c3ff\"},\"designMd\":\"---\\nname: Obsidian Vault\\ncolors:\\n  surface: '#0d1323'\\n  surface-dim: '#0d1323'\\n  surface-bright: '#33394a'\\n  surface-container-lowest: '#080e1d'\\n  surface-container-low: '#151b2b'\\n  surface-container: '#191f30'\\n  surface-container-high: '#242a3b'\\n  surface-container-highest: '#2f3446'\\n  on-surface: '#dde2f9'\\n  on-surface-variant: '#e0bfbd'\\n  inverse-surface: '#dde2f9'\\n  inverse-on-surface: '#2a3041'\\n  outline: '#a78a88'\\n  outline-variant: '#584140'\\n  surface-tint: '#ffb3b0'\\n  primary: '#ffb3b0'\\n  on-primary: '#68000f'\\n  primary-container: '#ff6b6b'\\n  on-primary-container: '#6d0010'\\n  inverse-primary: '#ae2f34'\\n  secondary: '#59dad1'\\n  on-secondary: '#003734'\\n  secondary-container: '#00a8a0'\\n  on-secondary-container: '#003532'\\n  tertiary: '#b9c3ff'\\n  on-tertiary: '#00228a'\\n  tertiary-container: '#7e94ff'\\n  on-tertiary-container: '#002490'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#ffdad8'\\n  primary-fixed-dim: '#ffb3b0'\\n  on-primary-fixed: '#410006'\\n  on-primary-fixed-variant: '#8c1520'\\n  secondary-fixed: '#79f6ed'\\n  secondary-fixed-dim: '#59dad1'\\n  on-secondary-fixed: '#00201e'\\n  on-secondary-fixed-variant: '#00504c'\\n  tertiary-fixed: '#dde1ff'\\n  tertiary-fixed-dim: '#b9c3ff'\\n  on-tertiary-fixed: '#001257'\\n  on-tertiary-fixed-variant: '#0034c0'\\n  background: '#0d1323'\\n  on-background: '#dde2f9'\\n  surface-variant: '#2f3446'\\ntypography:\\n  headline-xl:\\n    fontFamily: DM Sans\\n    fontSize: 40px\\n    fontWeight: '700'\\n    lineHeight: 48px\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '700'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '600'\\n    lineHeight: 32px\\n  body-lg:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  body-sm:\\n    fontFamily: DM Sans\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\n  mono-label:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 13px\\n    fontWeight: '500'\\n    lineHeight: 16px\\n    letterSpacing: 0.05em\\n  mono-data:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '400'\\n    lineHeight: 20px\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  container-padding: 24px\\n  gutter: 16px\\n  stack-sm: 8px\\n  stack-md: 16px\\n  stack-lg: 24px\\n---\\n\\n## Brand & Style\\n\\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \\\"Fortified Intelligence\\\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\\n\\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \\\"Kasa\\\" (Vault) security.\\n\\n## Colors\\n\\nThis design system utilizes a dark-first palette to create a high-focus environment.\\n\\n- **Background (Obsidian):** `#0C1222` serves as the foundation for the entire workspace.\\n- **Surface (Deep Slate):** `#162032` is used for containers, cards, and navigation bars, often with varying levels of opacity for glassmorphism.\\n- **Primary (Coral Rose):** `#FF6B6B` is reserved for high-priority actions, data sync indicators, and subtle glow effects.\\n- **Security/Success (Sea Teal):** `#20B2AA` indicates \\\"Güvenli\\\" (Secure) states, encryption status, and successful transfers.\\n- **Functional Accents:** Low-opacity white (#FFFFFF at 5-10%) is used for borders and dividers to maintain crispness without heavy visual weight.\\n\\n## Typography\\n\\nThe typography strategy balances modern approachability with technical rigor.\\n\\n- **Headings & UI Labels:** DM Sans provides a clean, geometric feel that remains legible in high-density Turkish text strings.\\n- **Technical Metrics:** IBM Plex Mono is used for all \\\"Veri\\\" (Data) displays, file sizes, encryption keys, and timestamp metrics to emphasize precision.\\n- **Text Alignment:** Favor left-aligned layouts for technical data readability. Use uppercase for `mono-label` roles to create a \\\"Dashboard\\\" feel.\\n\\n## Layout & Spacing\\n\\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\\n\\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \\\"Dosya\\\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \\n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\\n\\n## Elevation & Depth\\n\\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\\n\\n- **Base Layer:** Obsidian background (#0C1222).\\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \\\"Kasa\\\" items.\\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\\n\\n## Shapes\\n\\nThe shape language is structured and professional.\\n\\n- **Primary Radius:** `12px` (rounded-xl) is applied to all cards, modals, and primary containers.\\n- **Secondary Radius:** `8px` is used for inner elements like input fields and smaller buttons.\\n- **Interactive Elements:** Buttons and tags maintain the 8px radius to feel \\\"precise\\\" rather than \\\"bubbly.\\\"\\n- **Icons:** Use linear, 2px stroke icons to match the crisp border aesthetic.\\n\\n## Components\\n\\n### Buttons\\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \\n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\\n\\n### Cards (Kasa Kartları)\\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \\n- Padding must be exactly 24px (p-6).\\n\\n### Inputs (Giriş Alanları)\\n- Background: `#0C1222` (darker than the card surface).\\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\\n- Active State: Border changes to Sea Teal to signify \\\"Safe for input.\\\"\\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\\n\\n### Lists & Data Tables\\n- High-density rows (48px height).\\n- Use Sea Teal for \\\"Paylaşıldı\\\" (Shared) status and Coral Rose for \\\"Kilitli\\\" (Locked) or \\\"Uyarı\\\" (Alert) states.\\n- Hover state: `bg-white/5` with a `duration-200` transition.\\n\\n### Status Indicators\\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \\\"VaultForge Intelligence\\\" encryption.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#ff6b6b\",\"overrideSecondaryColor\":\"#20b2aa\",\"overrideTertiaryColor\":\"#4f6ef7\",\"overrideNeutralColor\":\"#0c1222\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"body-sm\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"32px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"mono-data\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"20px\"},\"mono-label\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"13px\",\"fontWeight\":\"500\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.05em\"}},\"spacing\":{\"container-padding\":\"24px\",\"gutter\":\"16px\",\"stack-lg\":\"24px\",\"stack-md\":\"16px\",\"stack-sm\":\"8px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}}],\"theme\":{}}},{\"text\":\"I've designed the **VaultForge Intelligence** platform—a premium, high-security Turkish cloud storage system. The design is built on an **Obsidian (#0C1222)** and **Deep Slate (#162032)** foundation, punctuated by **Coral Rose (#FF6B6B)** glow accents and **Sea Teal (#20B2AA)** security indicators.\\n\\n### Core Screens Produced:\\n1.  **Main Workspace (VaultForge Workspace)**: Features the central file vault with high-density data rows, a sync conflict inbox with collision chips, and the 'Sürüm Denetçisi' (Version Inspector) drawer for resolving file collisions.\\n2.  **Metrics Dashboard (VaultForge Analytics Dashboard)**: Anchored by a grid-cols-12 **Permission Exposure Heatmap**, showing risk levels from Coral Rose (High Risk) to Sea Teal (Safe). It includes 'Over-share' score trend lines and a **Share Cascade Radar** for visualizing revocation impacts.\\n3.  **Team & Settings (VaultForge Settings & Team)**: A high-fidelity user management portal and API key matrix with enterprise-grade controls, precise **p-6 padding**, and **rounded-xl cards**.\\n\\n### Design Rationale:\\n-   **Security-First Aesthetic**: Unlike collaborative canvases that lean toward navy/amber, this design uses 'Obsidian' to evoke a physical vault, with technical data rendered in **IBM Plex Mono** for high-density legibility.\\n-   **Intelligent Feedback**: Coral Rose is used strategically for 'Access Overload' warnings and risk hotspots, while Sea Teal validates security and sync health.\\n-   **Turkish-First UI**: All labels, from 'Kasa Merkezi' to 'Erişim Analizi', prioritize Turkish engineering teams.\\n\\nWould you like to explore the **Share Cascade Radar** in more detail, or perhaps refine the **Auto-Merge Rule Engine** interface?\"},{\"suggestion\":\"Add motion to the Permission Heatmap hover states\"},{\"suggestion\":\"Refine the Share Cascade Radar visualization\"},{\"suggestion\":\"Design the Enterprise Billing & Storage usage section\"}]}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "outputComponents": [
+        {
+          "designSystem": {
+            "designSystem": {
+              "displayName": "Obsidian Vault",
+              "styleGuidelines": "## Brand & Style\n\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \"Fortified Intelligence\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\n\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \"Kasa\" (Vault) security.\n\n## Layout & Spacing\n\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\n\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \"Dosya\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\n\n## Elevation & Depth\n\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\n\n- **Base Layer:** Obsidian background (#0C1222).\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \"Kasa\" items.\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\n\n## Components\n\n### Buttons\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\n\n### Cards (Kasa Kartları)\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \n- Padding must be exactly 24px (p-6).\n\n### Inputs (Giriş Alanları)\n- Background: `#0C1222` (darker than the card surface).\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\n- Active State: Border changes to Sea Teal to signify \"Safe for input.\"\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\n\n### Lists & Data Tables\n- High-density rows (48px height).\n- Use Sea Teal for \"Paylaşıldı\" (Shared) status and Coral Rose for \"Kilitli\" (Locked) or \"Uyarı\" (Alert) states.\n- Hover state: `bg-white/5` with a `duration-200` transition.\n\n### Status Indicators\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \"VaultForge Intelligence\" encryption.",
+              "theme": {
+                "bodyFont": "DM_SANS",
+                "bodyFontFamily": "Dm Sans",
+                "colorMode": "DARK",
+                "colorVariant": "FIDELITY",
+                "customColor": "#ff6b6b",
+                "designMd": "---\nname: Obsidian Vault\ncolors:\n  surface: '#0d1323'\n  surface-dim: '#0d1323'\n  surface-bright: '#33394a'\n  surface-container-lowest: '#080e1d'\n  surface-container-low: '#151b2b'\n  surface-container: '#191f30'\n  surface-container-high: '#242a3b'\n  surface-container-highest: '#2f3446'\n  on-surface: '#dde2f9'\n  on-surface-variant: '#e0bfbd'\n  inverse-surface: '#dde2f9'\n  inverse-on-surface: '#2a3041'\n  outline: '#a78a88'\n  outline-variant: '#584140'\n  surface-tint: '#ffb3b0'\n  primary: '#ffb3b0'\n  on-primary: '#68000f'\n  primary-container: '#ff6b6b'\n  on-primary-container: '#6d0010'\n  inverse-primary: '#ae2f34'\n  secondary: '#59dad1'\n  on-secondary: '#003734'\n  secondary-container: '#00a8a0'\n  on-secondary-container: '#003532'\n  tertiary: '#b9c3ff'\n  on-tertiary: '#00228a'\n  tertiary-container: '#7e94ff'\n  on-tertiary-container: '#002490'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#ffdad8'\n  primary-fixed-dim: '#ffb3b0'\n  on-primary-fixed: '#410006'\n  on-primary-fixed-variant: '#8c1520'\n  secondary-fixed: '#79f6ed'\n  secondary-fixed-dim: '#59dad1'\n  on-secondary-fixed: '#00201e'\n  on-secondary-fixed-variant: '#00504c'\n  tertiary-fixed: '#dde1ff'\n  tertiary-fixed-dim: '#b9c3ff'\n  on-tertiary-fixed: '#001257'\n  on-tertiary-fixed-variant: '#0034c0'\n  background: '#0d1323'\n  on-background: '#dde2f9'\n  surface-variant: '#2f3446'\ntypography:\n  headline-xl:\n    fontFamily: DM Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  body-lg:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  body-sm:\n    fontFamily: DM Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  mono-label:\n    fontFamily: IBM Plex Mono\n    fontSize: 13px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-data:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 24px\n  gutter: 16px\n  stack-sm: 8px\n  stack-md: 16px\n  stack-lg: 24px\n---\n\n## Brand & Style\n\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \"Fortified Intelligence\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\n\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \"Kasa\" (Vault) security.\n\n## Colors\n\nThis design system utilizes a dark-first palette to create a high-focus environment.\n\n- **Background (Obsidian):** `#0C1222` serves as the foundation for the entire workspace.\n- **Surface (Deep Slate):** `#162032` is used for containers, cards, and navigation bars, often with varying levels of opacity for glassmorphism.\n- **Primary (Coral Rose):** `#FF6B6B` is reserved for high-priority actions, data sync indicators, and subtle glow effects.\n- **Security/Success (Sea Teal):** `#20B2AA` indicates \"Güvenli\" (Secure) states, encryption status, and successful transfers.\n- **Functional Accents:** Low-opacity white (#FFFFFF at 5-10%) is used for borders and dividers to maintain crispness without heavy visual weight.\n\n## Typography\n\nThe typography strategy balances modern approachability with technical rigor.\n\n- **Headings & UI Labels:** DM Sans provides a clean, geometric feel that remains legible in high-density Turkish text strings.\n- **Technical Metrics:** IBM Plex Mono is used for all \"Veri\" (Data) displays, file sizes, encryption keys, and timestamp metrics to emphasize precision.\n- **Text Alignment:** Favor left-aligned layouts for technical data readability. Use uppercase for `mono-label` roles to create a \"Dashboard\" feel.\n\n## Layout & Spacing\n\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\n\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \"Dosya\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\n\n## Elevation & Depth\n\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\n\n- **Base Layer:** Obsidian background (#0C1222).\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \"Kasa\" items.\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\n\n## Shapes\n\nThe shape language is structured and professional.\n\n- **Primary Radius:** `12px` (rounded-xl) is applied to all cards, modals, and primary containers.\n- **Secondary Radius:** `8px` is used for inner elements like input fields and smaller buttons.\n- **Interactive Elements:** Buttons and tags maintain the 8px radius to feel \"precise\" rather than \"bubbly.\"\n- **Icons:** Use linear, 2px stroke icons to match the crisp border aesthetic.\n\n## Components\n\n### Buttons\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\n\n### Cards (Kasa Kartları)\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \n- Padding must be exactly 24px (p-6).\n\n### Inputs (Giriş Alanları)\n- Background: `#0C1222` (darker than the card surface).\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\n- Active State: Border changes to Sea Teal to signify \"Safe for input.\"\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\n\n### Lists & Data Tables\n- High-density rows (48px height).\n- Use Sea Teal for \"Paylaşıldı\" (Shared) status and Coral Rose for \"Kilitli\" (Locked) or \"Uyarı\" (Alert) states.\n- Hover state: `bg-white/5` with a `duration-200` transition.\n\n### Status Indicators\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \"VaultForge Intelligence\" encryption.",
+                "font": "DM_SANS",
+                "headlineFont": "DM_SANS",
+                "headlineFontFamily": "Dm Sans",
+                "labelFontFamily": "ibmPlexMono",
+                "namedColors": {
+                  "background": "#0d1323",
+                  "error": "#ffb4ab",
+                  "error_container": "#93000a",
+                  "inverse_on_surface": "#2a3041",
+                  "inverse_primary": "#ae2f34",
+                  "inverse_surface": "#dde2f9",
+                  "on_background": "#dde2f9",
+                  "on_error": "#690005",
+                  "on_error_container": "#ffdad6",
+                  "on_primary": "#68000f",
+                  "on_primary_container": "#6d0010",
+                  "on_primary_fixed": "#410006",
+                  "on_primary_fixed_variant": "#8c1520",
+                  "on_secondary": "#003734",
+                  "on_secondary_container": "#003532",
+                  "on_secondary_fixed": "#00201e",
+                  "on_secondary_fixed_variant": "#00504c",
+                  "on_surface": "#dde2f9",
+                  "on_surface_variant": "#e0bfbd",
+                  "on_tertiary": "#00228a",
+                  "on_tertiary_container": "#002490",
+                  "on_tertiary_fixed": "#001257",
+                  "on_tertiary_fixed_variant": "#0034c0",
+                  "outline": "#a78a88",
+                  "outline_variant": "#584140",
+                  "primary": "#ffb3b0",
+                  "primary_container": "#ff6b6b",
+                  "primary_fixed": "#ffdad8",
+                  "primary_fixed_dim": "#ffb3b0",
+                  "secondary": "#59dad1",
+                  "secondary_container": "#00a8a0",
+                  "secondary_fixed": "#79f6ed",
+                  "secondary_fixed_dim": "#59dad1",
+                  "surface": "#0d1323",
+                  "surface_bright": "#33394a",
+                  "surface_container": "#191f30",
+                  "surface_container_high": "#242a3b",
+                  "surface_container_highest": "#2f3446",
+                  "surface_container_low": "#151b2b",
+                  "surface_container_lowest": "#080e1d",
+                  "surface_dim": "#0d1323",
+                  "surface_tint": "#ffb3b0",
+                  "surface_variant": "#2f3446",
+                  "tertiary": "#b9c3ff",
+                  "tertiary_container": "#7e94ff",
+                  "tertiary_fixed": "#dde1ff",
+                  "tertiary_fixed_dim": "#b9c3ff"
+                },
+                "overrideNeutralColor": "#0c1222",
+                "overridePrimaryColor": "#ff6b6b",
+                "overrideSecondaryColor": "#20b2aa",
+                "overrideTertiaryColor": "#4f6ef7",
+                "roundness": "ROUND_EIGHT",
+                "spacing": {
+                  "container-padding": "24px",
+                  "gutter": "16px",
+                  "stack-lg": "24px",
+                  "stack-md": "16px",
+                  "stack-sm": "8px"
+                },
+                "spacingScale": 2,
+                "typography": {
+                  "body-lg": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "18px",
+                    "fontWeight": "400",
+                    "lineHeight": "28px"
+                  },
+                  "body-md": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px"
+                  },
+                  "body-sm": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px"
+                  },
+                  "headline-lg": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "32px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.01em",
+                    "lineHeight": "40px"
+                  },
+                  "headline-md": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "32px"
+                  },
+                  "headline-xl": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "40px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "48px"
+                  },
+                  "mono-data": {
+                    "fontFamily": "IBM Plex Mono",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px"
+                  },
+                  "mono-label": {
+                    "fontFamily": "IBM Plex Mono",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "letterSpacing": "0.05em",
+                    "lineHeight": "16px"
+                  }
+                }
+              }
+            },
+            "name": "assets/b71c10c6a52e4699b744fcf581893d85",
+            "version": "1"
+          }
+        },
+        {
+          "design": {
+            "screens": [
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "Obsidian Vault",
+                    "styleGuidelines": "## Brand & Style\n\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \"Fortified Intelligence\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\n\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \"Kasa\" (Vault) security.\n\n## Layout & Spacing\n\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\n\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \"Dosya\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\n\n## Elevation & Depth\n\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\n\n- **Base Layer:** Obsidian background (#0C1222).\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \"Kasa\" items.\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\n\n## Components\n\n### Buttons\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\n\n### Cards (Kasa Kartları)\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \n- Padding must be exactly 24px (p-6).\n\n### Inputs (Giriş Alanları)\n- Background: `#0C1222` (darker than the card surface).\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\n- Active State: Border changes to Sea Teal to signify \"Safe for input.\"\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\n\n### Lists & Data Tables\n- High-density rows (48px height).\n- Use Sea Teal for \"Paylaşıldı\" (Shared) status and Coral Rose for \"Kilitli\" (Locked) or \"Uyarı\" (Alert) states.\n- Hover state: `bg-white/5` with a `duration-200` transition.\n\n### Status Indicators\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \"VaultForge Intelligence\" encryption.",
+                    "theme": {
+                      "bodyFont": "DM_SANS",
+                      "bodyFontFamily": "Dm Sans",
+                      "colorMode": "DARK",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#ff6b6b",
+                      "designMd": "---\nname: Obsidian Vault\ncolors:\n  surface: '#0d1323'\n  surface-dim: '#0d1323'\n  surface-bright: '#33394a'\n  surface-container-lowest: '#080e1d'\n  surface-container-low: '#151b2b'\n  surface-container: '#191f30'\n  surface-container-high: '#242a3b'\n  surface-container-highest: '#2f3446'\n  on-surface: '#dde2f9'\n  on-surface-variant: '#e0bfbd'\n  inverse-surface: '#dde2f9'\n  inverse-on-surface: '#2a3041'\n  outline: '#a78a88'\n  outline-variant: '#584140'\n  surface-tint: '#ffb3b0'\n  primary: '#ffb3b0'\n  on-primary: '#68000f'\n  primary-container: '#ff6b6b'\n  on-primary-container: '#6d0010'\n  inverse-primary: '#ae2f34'\n  secondary: '#59dad1'\n  on-secondary: '#003734'\n  secondary-container: '#00a8a0'\n  on-secondary-container: '#003532'\n  tertiary: '#b9c3ff'\n  on-tertiary: '#00228a'\n  tertiary-container: '#7e94ff'\n  on-tertiary-container: '#002490'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#ffdad8'\n  primary-fixed-dim: '#ffb3b0'\n  on-primary-fixed: '#410006'\n  on-primary-fixed-variant: '#8c1520'\n  secondary-fixed: '#79f6ed'\n  secondary-fixed-dim: '#59dad1'\n  on-secondary-fixed: '#00201e'\n  on-secondary-fixed-variant: '#00504c'\n  tertiary-fixed: '#dde1ff'\n  tertiary-fixed-dim: '#b9c3ff'\n  on-tertiary-fixed: '#001257'\n  on-tertiary-fixed-variant: '#0034c0'\n  background: '#0d1323'\n  on-background: '#dde2f9'\n  surface-variant: '#2f3446'\ntypography:\n  headline-xl:\n    fontFamily: DM Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  body-lg:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  body-sm:\n    fontFamily: DM Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  mono-label:\n    fontFamily: IBM Plex Mono\n    fontSize: 13px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-data:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 24px\n  gutter: 16px\n  stack-sm: 8px\n  stack-md: 16px\n  stack-lg: 24px\n---\n\n## Brand & Style\n\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \"Fortified Intelligence\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\n\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \"Kasa\" (Vault) security.\n\n## Colors\n\nThis design system utilizes a dark-first palette to create a high-focus environment.\n\n- **Background (Obsidian):** `#0C1222` serves as the foundation for the entire workspace.\n- **Surface (Deep Slate):** `#162032` is used for containers, cards, and navigation bars, often with varying levels of opacity for glassmorphism.\n- **Primary (Coral Rose):** `#FF6B6B` is reserved for high-priority actions, data sync indicators, and subtle glow effects.\n- **Security/Success (Sea Teal):** `#20B2AA` indicates \"Güvenli\" (Secure) states, encryption status, and successful transfers.\n- **Functional Accents:** Low-opacity white (#FFFFFF at 5-10%) is used for borders and dividers to maintain crispness without heavy visual weight.\n\n## Typography\n\nThe typography strategy balances modern approachability with technical rigor.\n\n- **Headings & UI Labels:** DM Sans provides a clean, geometric feel that remains legible in high-density Turkish text strings.\n- **Technical Metrics:** IBM Plex Mono is used for all \"Veri\" (Data) displays, file sizes, encryption keys, and timestamp metrics to emphasize precision.\n- **Text Alignment:** Favor left-aligned layouts for technical data readability. Use uppercase for `mono-label` roles to create a \"Dashboard\" feel.\n\n## Layout & Spacing\n\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\n\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \"Dosya\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\n\n## Elevation & Depth\n\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\n\n- **Base Layer:** Obsidian background (#0C1222).\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \"Kasa\" items.\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\n\n## Shapes\n\nThe shape language is structured and professional.\n\n- **Primary Radius:** `12px` (rounded-xl) is applied to all cards, modals, and primary containers.\n- **Secondary Radius:** `8px` is used for inner elements like input fields and smaller buttons.\n- **Interactive Elements:** Buttons and tags maintain the 8px radius to feel \"precise\" rather than \"bubbly.\"\n- **Icons:** Use linear, 2px stroke icons to match the crisp border aesthetic.\n\n## Components\n\n### Buttons\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\n\n### Cards (Kasa Kartları)\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \n- Padding must be exactly 24px (p-6).\n\n### Inputs (Giriş Alanları)\n- Background: `#0C1222` (darker than the card surface).\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\n- Active State: Border changes to Sea Teal to signify \"Safe for input.\"\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\n\n### Lists & Data Tables\n- High-density rows (48px height).\n- Use Sea Teal for \"Paylaşıldı\" (Shared) status and Coral Rose for \"Kilitli\" (Locked) or \"Uyarı\" (Alert) states.\n- Hover state: `bg-white/5` with a `duration-200` transition.\n\n### Status Indicators\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \"VaultForge Intelligence\" encryption.",
+                      "font": "DM_SANS",
+                      "headlineFont": "DM_SANS",
+                      "headlineFontFamily": "Dm Sans",
+                      "labelFontFamily": "ibmPlexMono",
+                      "namedColors": {
+                        "background": "#0d1323",
+                        "error": "#ffb4ab",
+                        "error_container": "#93000a",
+                        "inverse_on_surface": "#2a3041",
+                        "inverse_primary": "#ae2f34",
+                        "inverse_surface": "#dde2f9",
+                        "on_background": "#dde2f9",
+                        "on_error": "#690005",
+                        "on_error_container": "#ffdad6",
+                        "on_primary": "#68000f",
+                        "on_primary_container": "#6d0010",
+                        "on_primary_fixed": "#410006",
+                        "on_primary_fixed_variant": "#8c1520",
+                        "on_secondary": "#003734",
+                        "on_secondary_container": "#003532",
+                        "on_secondary_fixed": "#00201e",
+                        "on_secondary_fixed_variant": "#00504c",
+                        "on_surface": "#dde2f9",
+                        "on_surface_variant": "#e0bfbd",
+                        "on_tertiary": "#00228a",
+                        "on_tertiary_container": "#002490",
+                        "on_tertiary_fixed": "#001257",
+                        "on_tertiary_fixed_variant": "#0034c0",
+                        "outline": "#a78a88",
+                        "outline_variant": "#584140",
+                        "primary": "#ffb3b0",
+                        "primary_container": "#ff6b6b",
+                        "primary_fixed": "#ffdad8",
+                        "primary_fixed_dim": "#ffb3b0",
+                        "secondary": "#59dad1",
+                        "secondary_container": "#00a8a0",
+                        "secondary_fixed": "#79f6ed",
+                        "secondary_fixed_dim": "#59dad1",
+                        "surface": "#0d1323",
+                        "surface_bright": "#33394a",
+                        "surface_container": "#191f30",
+                        "surface_container_high": "#242a3b",
+                        "surface_container_highest": "#2f3446",
+                        "surface_container_low": "#151b2b",
+                        "surface_container_lowest": "#080e1d",
+                        "surface_dim": "#0d1323",
+                        "surface_tint": "#ffb3b0",
+                        "surface_variant": "#2f3446",
+                        "tertiary": "#b9c3ff",
+                        "tertiary_container": "#7e94ff",
+                        "tertiary_fixed": "#dde1ff",
+                        "tertiary_fixed_dim": "#b9c3ff"
+                      },
+                      "overrideNeutralColor": "#0c1222",
+                      "overridePrimaryColor": "#ff6b6b",
+                      "overrideSecondaryColor": "#20b2aa",
+                      "overrideTertiaryColor": "#4f6ef7",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "container-padding": "24px",
+                        "gutter": "16px",
+                        "stack-lg": "24px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "18px",
+                          "fontWeight": "400",
+                          "lineHeight": "28px"
+                        },
+                        "body-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "16px",
+                          "fontWeight": "400",
+                          "lineHeight": "24px"
+                        },
+                        "body-sm": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "14px",
+                          "fontWeight": "400",
+                          "lineHeight": "20px"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "32px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "40px"
+                        },
+                        "headline-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "24px",
+                          "fontWeight": "600",
+                          "lineHeight": "32px"
+                        },
+                        "headline-xl": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "40px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "48px"
+                        },
+                        "mono-data": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "14px",
+                          "fontWeight": "400",
+                          "lineHeight": "20px"
+                        },
+                        "mono-label": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "13px",
+                          "fontWeight": "500",
+                          "letterSpacing": "0.05em",
+                          "lineHeight": "16px"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/b71c10c6a52e4699b744fcf581893d85",
+                  "version": "1"
+                },
+                "deviceType": "DESKTOP",
+                "generatedBy": "figaro_agent",
+                "height": "2048",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzAxM2QxMmU4ZjcwMTRiODJiOTAyMmIxZDFhYzUzYzQ1EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2NzA0ODcxNDg4NjczNzQwNzMz&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/6704871488673740733/files/533a7d39c7394a5dbd79c9662d8bed24"
+                },
+                "id": "2760701fc47f4dce8436eac9f2808e2f",
+                "name": "projects/6704871488673740733/screens/2760701fc47f4dce8436eac9f2808e2f",
+                "prompt": "PAGE 2 — METRICS DASHBOARD:\n- Permission Exposure Heatmap: A large grid-cols-12 grid displaying vault/file exposure. Colors ranging from Sea Teal (#20B2AA - Safe) to Coral Rose (#FF6B6B - High Risk).\n- Over-share Score Charts: Trend lines showing security risk over time.\n- Share Cascade Radar: A radial graph visualization showing how a share revocation impacts the entire permission chain.\n- Stats Grid: KPIs for 'Access Overload', 'Active Share Links', and 'Revocation Impact'.\n- Badges: Enterprise/Pro badges for monetization tiers.\n- Typography: IBM Plex Mono for all numeric data and technical logs.\n- Copy: Turkish (e.g., 'Erişim Analizi', 'Paylaşım Isı Haritası', 'Risk Skoru').",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLs2e0kiU71QMjZqHs6qg3i6re_0p2bYUARHZ0HpYr6K-evyCp1XG99fy8FSxf592PPkRwn4_qCNjJKm7MPcJiII8MeD7UcjCo5ZPQ4_Jh3S-rsbCAFnbMDTLIUx_Js6izY9RX29RLw-uJrAETb_NvUqaRs-gKrVqGH0s2onTP6yzMpDyk1d_IXp4ksfNSzM1Fc48AynfY157A-spHZOGvgEywCqQ8T2tXKL4KppI_orJf4wQaJI5kIo3mQ",
+                  "name": "projects/6704871488673740733/files/f71231639580430ca1b19359ce8501d9"
+                },
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "DARK",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#ff6b6b",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#0d1323",
+                    "error": "#ffb4ab",
+                    "error_container": "#93000a",
+                    "inverse_on_surface": "#2a3041",
+                    "inverse_primary": "#ae2f34",
+                    "inverse_surface": "#dde2f9",
+                    "on_background": "#dde2f9",
+                    "on_error": "#690005",
+                    "on_error_container": "#ffdad6",
+                    "on_primary": "#68000f",
+                    "on_primary_container": "#6d0010",
+                    "on_primary_fixed": "#410006",
+                    "on_primary_fixed_variant": "#8c1520",
+                    "on_secondary": "#003734",
+                    "on_secondary_container": "#003532",
+                    "on_secondary_fixed": "#00201e",
+                    "on_secondary_fixed_variant": "#00504c",
+                    "on_surface": "#dde2f9",
+                    "on_surface_variant": "#e0bfbd",
+                    "on_tertiary": "#00228a",
+                    "on_tertiary_container": "#002490",
+                    "on_tertiary_fixed": "#001257",
+                    "on_tertiary_fixed_variant": "#0034c0",
+                    "outline": "#a78a88",
+                    "outline_variant": "#584140",
+                    "primary": "#ffb3b0",
+                    "primary_container": "#ff6b6b",
+                    "primary_fixed": "#ffdad8",
+                    "primary_fixed_dim": "#ffb3b0",
+                    "secondary": "#59dad1",
+                    "secondary_container": "#00a8a0",
+                    "secondary_fixed": "#79f6ed",
+                    "secondary_fixed_dim": "#59dad1",
+                    "surface": "#0d1323",
+                    "surface_bright": "#33394a",
+                    "surface_container": "#191f30",
+                    "surface_container_high": "#242a3b",
+                    "surface_container_highest": "#2f3446",
+                    "surface_container_low": "#151b2b",
+                    "surface_container_lowest": "#080e1d",
+                    "surface_dim": "#0d1323",
+                    "surface_tint": "#ffb3b0",
+                    "surface_variant": "#2f3446",
+                    "tertiary": "#b9c3ff",
+                    "tertiary_container": "#7e94ff",
+                    "tertiary_fixed": "#dde1ff",
+                    "tertiary_fixed_dim": "#b9c3ff"
+                  },
+                  "overrideNeutralColor": "#0c1222",
+                  "overridePrimaryColor": "#ff6b6b",
+                  "overrideSecondaryColor": "#20b2aa",
+                  "overrideTertiaryColor": "#4f6ef7",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "container-padding": "24px",
+                    "gutter": "16px",
+                    "stack-lg": "24px",
+                    "stack-md": "16px",
+                    "stack-sm": "8px"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "18px",
+                      "fontWeight": "400",
+                      "lineHeight": "28px"
+                    },
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "16px",
+                      "fontWeight": "400",
+                      "lineHeight": "24px"
+                    },
+                    "body-sm": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "32px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "40px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "600",
+                      "lineHeight": "32px"
+                    },
+                    "headline-xl": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "40px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "48px"
+                    },
+                    "mono-data": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "mono-label": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "13px",
+                      "fontWeight": "500",
+                      "letterSpacing": "0.05em",
+                      "lineHeight": "16px"
+                    }
+                  }
+                },
+                "title": "VaultForge Analytics Dashboard",
+                "width": "2560"
+              },
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "Obsidian Vault",
+                    "styleGuidelines": "## Brand & Style\n\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \"Fortified Intelligence\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\n\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \"Kasa\" (Vault) security.\n\n## Layout & Spacing\n\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\n\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \"Dosya\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\n\n## Elevation & Depth\n\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\n\n- **Base Layer:** Obsidian background (#0C1222).\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \"Kasa\" items.\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\n\n## Components\n\n### Buttons\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\n\n### Cards (Kasa Kartları)\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \n- Padding must be exactly 24px (p-6).\n\n### Inputs (Giriş Alanları)\n- Background: `#0C1222` (darker than the card surface).\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\n- Active State: Border changes to Sea Teal to signify \"Safe for input.\"\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\n\n### Lists & Data Tables\n- High-density rows (48px height).\n- Use Sea Teal for \"Paylaşıldı\" (Shared) status and Coral Rose for \"Kilitli\" (Locked) or \"Uyarı\" (Alert) states.\n- Hover state: `bg-white/5` with a `duration-200` transition.\n\n### Status Indicators\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \"VaultForge Intelligence\" encryption.",
+                    "theme": {
+                      "bodyFont": "DM_SANS",
+                      "bodyFontFamily": "Dm Sans",
+                      "colorMode": "DARK",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#ff6b6b",
+                      "designMd": "---\nname: Obsidian Vault\ncolors:\n  surface: '#0d1323'\n  surface-dim: '#0d1323'\n  surface-bright: '#33394a'\n  surface-container-lowest: '#080e1d'\n  surface-container-low: '#151b2b'\n  surface-container: '#191f30'\n  surface-container-high: '#242a3b'\n  surface-container-highest: '#2f3446'\n  on-surface: '#dde2f9'\n  on-surface-variant: '#e0bfbd'\n  inverse-surface: '#dde2f9'\n  inverse-on-surface: '#2a3041'\n  outline: '#a78a88'\n  outline-variant: '#584140'\n  surface-tint: '#ffb3b0'\n  primary: '#ffb3b0'\n  on-primary: '#68000f'\n  primary-container: '#ff6b6b'\n  on-primary-container: '#6d0010'\n  inverse-primary: '#ae2f34'\n  secondary: '#59dad1'\n  on-secondary: '#003734'\n  secondary-container: '#00a8a0'\n  on-secondary-container: '#003532'\n  tertiary: '#b9c3ff'\n  on-tertiary: '#00228a'\n  tertiary-container: '#7e94ff'\n  on-tertiary-container: '#002490'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#ffdad8'\n  primary-fixed-dim: '#ffb3b0'\n  on-primary-fixed: '#410006'\n  on-primary-fixed-variant: '#8c1520'\n  secondary-fixed: '#79f6ed'\n  secondary-fixed-dim: '#59dad1'\n  on-secondary-fixed: '#00201e'\n  on-secondary-fixed-variant: '#00504c'\n  tertiary-fixed: '#dde1ff'\n  tertiary-fixed-dim: '#b9c3ff'\n  on-tertiary-fixed: '#001257'\n  on-tertiary-fixed-variant: '#0034c0'\n  background: '#0d1323'\n  on-background: '#dde2f9'\n  surface-variant: '#2f3446'\ntypography:\n  headline-xl:\n    fontFamily: DM Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  body-lg:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  body-sm:\n    fontFamily: DM Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  mono-label:\n    fontFamily: IBM Plex Mono\n    fontSize: 13px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-data:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 24px\n  gutter: 16px\n  stack-sm: 8px\n  stack-md: 16px\n  stack-lg: 24px\n---\n\n## Brand & Style\n\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \"Fortified Intelligence\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\n\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \"Kasa\" (Vault) security.\n\n## Colors\n\nThis design system utilizes a dark-first palette to create a high-focus environment.\n\n- **Background (Obsidian):** `#0C1222` serves as the foundation for the entire workspace.\n- **Surface (Deep Slate):** `#162032` is used for containers, cards, and navigation bars, often with varying levels of opacity for glassmorphism.\n- **Primary (Coral Rose):** `#FF6B6B` is reserved for high-priority actions, data sync indicators, and subtle glow effects.\n- **Security/Success (Sea Teal):** `#20B2AA` indicates \"Güvenli\" (Secure) states, encryption status, and successful transfers.\n- **Functional Accents:** Low-opacity white (#FFFFFF at 5-10%) is used for borders and dividers to maintain crispness without heavy visual weight.\n\n## Typography\n\nThe typography strategy balances modern approachability with technical rigor.\n\n- **Headings & UI Labels:** DM Sans provides a clean, geometric feel that remains legible in high-density Turkish text strings.\n- **Technical Metrics:** IBM Plex Mono is used for all \"Veri\" (Data) displays, file sizes, encryption keys, and timestamp metrics to emphasize precision.\n- **Text Alignment:** Favor left-aligned layouts for technical data readability. Use uppercase for `mono-label` roles to create a \"Dashboard\" feel.\n\n## Layout & Spacing\n\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\n\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \"Dosya\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\n\n## Elevation & Depth\n\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\n\n- **Base Layer:** Obsidian background (#0C1222).\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \"Kasa\" items.\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\n\n## Shapes\n\nThe shape language is structured and professional.\n\n- **Primary Radius:** `12px` (rounded-xl) is applied to all cards, modals, and primary containers.\n- **Secondary Radius:** `8px` is used for inner elements like input fields and smaller buttons.\n- **Interactive Elements:** Buttons and tags maintain the 8px radius to feel \"precise\" rather than \"bubbly.\"\n- **Icons:** Use linear, 2px stroke icons to match the crisp border aesthetic.\n\n## Components\n\n### Buttons\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\n\n### Cards (Kasa Kartları)\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \n- Padding must be exactly 24px (p-6).\n\n### Inputs (Giriş Alanları)\n- Background: `#0C1222` (darker than the card surface).\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\n- Active State: Border changes to Sea Teal to signify \"Safe for input.\"\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\n\n### Lists & Data Tables\n- High-density rows (48px height).\n- Use Sea Teal for \"Paylaşıldı\" (Shared) status and Coral Rose for \"Kilitli\" (Locked) or \"Uyarı\" (Alert) states.\n- Hover state: `bg-white/5` with a `duration-200` transition.\n\n### Status Indicators\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \"VaultForge Intelligence\" encryption.",
+                      "font": "DM_SANS",
+                      "headlineFont": "DM_SANS",
+                      "headlineFontFamily": "Dm Sans",
+                      "labelFontFamily": "ibmPlexMono",
+                      "namedColors": {
+                        "background": "#0d1323",
+                        "error": "#ffb4ab",
+                        "error_container": "#93000a",
+                        "inverse_on_surface": "#2a3041",
+                        "inverse_primary": "#ae2f34",
+                        "inverse_surface": "#dde2f9",
+                        "on_background": "#dde2f9",
+                        "on_error": "#690005",
+                        "on_error_container": "#ffdad6",
+                        "on_primary": "#68000f",
+                        "on_primary_container": "#6d0010",
+                        "on_primary_fixed": "#410006",
+                        "on_primary_fixed_variant": "#8c1520",
+                        "on_secondary": "#003734",
+                        "on_secondary_container": "#003532",
+                        "on_secondary_fixed": "#00201e",
+                        "on_secondary_fixed_variant": "#00504c",
+                        "on_surface": "#dde2f9",
+                        "on_surface_variant": "#e0bfbd",
+                        "on_tertiary": "#00228a",
+                        "on_tertiary_container": "#002490",
+                        "on_tertiary_fixed": "#001257",
+                        "on_tertiary_fixed_variant": "#0034c0",
+                        "outline": "#a78a88",
+                        "outline_variant": "#584140",
+                        "primary": "#ffb3b0",
+                        "primary_container": "#ff6b6b",
+                        "primary_fixed": "#ffdad8",
+                        "primary_fixed_dim": "#ffb3b0",
+                        "secondary": "#59dad1",
+                        "secondary_container": "#00a8a0",
+                        "secondary_fixed": "#79f6ed",
+                        "secondary_fixed_dim": "#59dad1",
+                        "surface": "#0d1323",
+                        "surface_bright": "#33394a",
+                        "surface_container": "#191f30",
+                        "surface_container_high": "#242a3b",
+                        "surface_container_highest": "#2f3446",
+                        "surface_container_low": "#151b2b",
+                        "surface_container_lowest": "#080e1d",
+                        "surface_dim": "#0d1323",
+                        "surface_tint": "#ffb3b0",
+                        "surface_variant": "#2f3446",
+                        "tertiary": "#b9c3ff",
+                        "tertiary_container": "#7e94ff",
+                        "tertiary_fixed": "#dde1ff",
+                        "tertiary_fixed_dim": "#b9c3ff"
+                      },
+                      "overrideNeutralColor": "#0c1222",
+                      "overridePrimaryColor": "#ff6b6b",
+                      "overrideSecondaryColor": "#20b2aa",
+                      "overrideTertiaryColor": "#4f6ef7",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "container-padding": "24px",
+                        "gutter": "16px",
+                        "stack-lg": "24px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "18px",
+                          "fontWeight": "400",
+                          "lineHeight": "28px"
+                        },
+                        "body-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "16px",
+                          "fontWeight": "400",
+                          "lineHeight": "24px"
+                        },
+                        "body-sm": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "14px",
+                          "fontWeight": "400",
+                          "lineHeight": "20px"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "32px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "40px"
+                        },
+                        "headline-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "24px",
+                          "fontWeight": "600",
+                          "lineHeight": "32px"
+                        },
+                        "headline-xl": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "40px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "48px"
+                        },
+                        "mono-data": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "14px",
+                          "fontWeight": "400",
+                          "lineHeight": "20px"
+                        },
+                        "mono-label": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "13px",
+                          "fontWeight": "500",
+                          "letterSpacing": "0.05em",
+                          "lineHeight": "16px"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/b71c10c6a52e4699b744fcf581893d85",
+                  "version": "1"
+                },
+                "deviceType": "DESKTOP",
+                "generatedBy": "figaro_agent",
+                "height": "2048",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzYzMmYyYTVhNTIzYTQyMDI4NzhiZWZjNTFhMDhjMTI5EgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2NzA0ODcxNDg4NjczNzQwNzMz&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/6704871488673740733/files/3447cec91d6c40458f67ba6fa5bf6b1f"
+                },
+                "id": "a0c5ac497cf7474a8f1d723a1f4c4d48",
+                "name": "projects/6704871488673740733/screens/a0c5ac497cf7474a8f1d723a1f4c4d48",
+                "prompt": "PAGE 1 — MAIN WORKSPACE: \n- Center panel: File vault list with high-density rows. Columns: Dosya Adı, Sahibi, Boyut, Son Değişiklik, Güvenlik Skoru.\n- Version Inspector Drawer (Right): Shows version collision chips, version history, and collision resolution options.\n- Sync Conflict Inbox: A section with conflict severity badges (Critical/Warning/Info), duplicate file indicators, and an auto-merge suggestion panel.\n- Style: Glassmorphism surfaces on #0C1222 obsidian background. Coral Rose #FF6B6B glow on active items. \n- Layout: SideNavBar on left, center content, right drawer.\n- Copy: Turkish (e.g., 'Kasa Merkezi', 'Sürüm Denetçisi', 'Çakışma Çözümü').",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLvYfj9ZOV14DKgl7t7IIKKDmc_wsvc6ehoKrZSyHPOEAvFEIY7QtvOCNgbQsFV4AaSrUrfcRbNFPEPL-1oiJsUNs-WAdxUHqQMCTV84M1kBaLvipiYoPunxdsMPcAw2a5AV3Mjint0t2yL2s2rCWX8MLa8XO8zaSGGHK3xAmeaLYQN8BErnk5_AZ2mzZeSeN-MBgKbW3jA_y8XJs4floFCbuEnOTD1avGJmGFcMdP0iCPKGDa2gd9q-LZw",
+                  "name": "projects/6704871488673740733/files/1103437994df43878f0528b88722fa0f"
+                },
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "DARK",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#ff6b6b",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#0d1323",
+                    "error": "#ffb4ab",
+                    "error_container": "#93000a",
+                    "inverse_on_surface": "#2a3041",
+                    "inverse_primary": "#ae2f34",
+                    "inverse_surface": "#dde2f9",
+                    "on_background": "#dde2f9",
+                    "on_error": "#690005",
+                    "on_error_container": "#ffdad6",
+                    "on_primary": "#68000f",
+                    "on_primary_container": "#6d0010",
+                    "on_primary_fixed": "#410006",
+                    "on_primary_fixed_variant": "#8c1520",
+                    "on_secondary": "#003734",
+                    "on_secondary_container": "#003532",
+                    "on_secondary_fixed": "#00201e",
+                    "on_secondary_fixed_variant": "#00504c",
+                    "on_surface": "#dde2f9",
+                    "on_surface_variant": "#e0bfbd",
+                    "on_tertiary": "#00228a",
+                    "on_tertiary_container": "#002490",
+                    "on_tertiary_fixed": "#001257",
+                    "on_tertiary_fixed_variant": "#0034c0",
+                    "outline": "#a78a88",
+                    "outline_variant": "#584140",
+                    "primary": "#ffb3b0",
+                    "primary_container": "#ff6b6b",
+                    "primary_fixed": "#ffdad8",
+                    "primary_fixed_dim": "#ffb3b0",
+                    "secondary": "#59dad1",
+                    "secondary_container": "#00a8a0",
+                    "secondary_fixed": "#79f6ed",
+                    "secondary_fixed_dim": "#59dad1",
+                    "surface": "#0d1323",
+                    "surface_bright": "#33394a",
+                    "surface_container": "#191f30",
+                    "surface_container_high": "#242a3b",
+                    "surface_container_highest": "#2f3446",
+                    "surface_container_low": "#151b2b",
+                    "surface_container_lowest": "#080e1d",
+                    "surface_dim": "#0d1323",
+                    "surface_tint": "#ffb3b0",
+                    "surface_variant": "#2f3446",
+                    "tertiary": "#b9c3ff",
+                    "tertiary_container": "#7e94ff",
+                    "tertiary_fixed": "#dde1ff",
+                    "tertiary_fixed_dim": "#b9c3ff"
+                  },
+                  "overrideNeutralColor": "#0c1222",
+                  "overridePrimaryColor": "#ff6b6b",
+                  "overrideSecondaryColor": "#20b2aa",
+                  "overrideTertiaryColor": "#4f6ef7",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "container-padding": "24px",
+                    "gutter": "16px",
+                    "stack-lg": "24px",
+                    "stack-md": "16px",
+                    "stack-sm": "8px"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "18px",
+                      "fontWeight": "400",
+                      "lineHeight": "28px"
+                    },
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "16px",
+                      "fontWeight": "400",
+                      "lineHeight": "24px"
+                    },
+                    "body-sm": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "32px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "40px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "600",
+                      "lineHeight": "32px"
+                    },
+                    "headline-xl": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "40px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "48px"
+                    },
+                    "mono-data": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "mono-label": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "13px",
+                      "fontWeight": "500",
+                      "letterSpacing": "0.05em",
+                      "lineHeight": "16px"
+                    }
+                  }
+                },
+                "title": "VaultForge Workspace",
+                "width": "2560"
+              },
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "Obsidian Vault",
+                    "styleGuidelines": "## Brand & Style\n\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \"Fortified Intelligence\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\n\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \"Kasa\" (Vault) security.\n\n## Layout & Spacing\n\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\n\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \"Dosya\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\n\n## Elevation & Depth\n\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\n\n- **Base Layer:** Obsidian background (#0C1222).\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \"Kasa\" items.\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\n\n## Components\n\n### Buttons\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\n\n### Cards (Kasa Kartları)\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \n- Padding must be exactly 24px (p-6).\n\n### Inputs (Giriş Alanları)\n- Background: `#0C1222` (darker than the card surface).\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\n- Active State: Border changes to Sea Teal to signify \"Safe for input.\"\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\n\n### Lists & Data Tables\n- High-density rows (48px height).\n- Use Sea Teal for \"Paylaşıldı\" (Shared) status and Coral Rose for \"Kilitli\" (Locked) or \"Uyarı\" (Alert) states.\n- Hover state: `bg-white/5` with a `duration-200` transition.\n\n### Status Indicators\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \"VaultForge Intelligence\" encryption.",
+                    "theme": {
+                      "bodyFont": "DM_SANS",
+                      "bodyFontFamily": "Dm Sans",
+                      "colorMode": "DARK",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#ff6b6b",
+                      "designMd": "---\nname: Obsidian Vault\ncolors:\n  surface: '#0d1323'\n  surface-dim: '#0d1323'\n  surface-bright: '#33394a'\n  surface-container-lowest: '#080e1d'\n  surface-container-low: '#151b2b'\n  surface-container: '#191f30'\n  surface-container-high: '#242a3b'\n  surface-container-highest: '#2f3446'\n  on-surface: '#dde2f9'\n  on-surface-variant: '#e0bfbd'\n  inverse-surface: '#dde2f9'\n  inverse-on-surface: '#2a3041'\n  outline: '#a78a88'\n  outline-variant: '#584140'\n  surface-tint: '#ffb3b0'\n  primary: '#ffb3b0'\n  on-primary: '#68000f'\n  primary-container: '#ff6b6b'\n  on-primary-container: '#6d0010'\n  inverse-primary: '#ae2f34'\n  secondary: '#59dad1'\n  on-secondary: '#003734'\n  secondary-container: '#00a8a0'\n  on-secondary-container: '#003532'\n  tertiary: '#b9c3ff'\n  on-tertiary: '#00228a'\n  tertiary-container: '#7e94ff'\n  on-tertiary-container: '#002490'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#ffdad8'\n  primary-fixed-dim: '#ffb3b0'\n  on-primary-fixed: '#410006'\n  on-primary-fixed-variant: '#8c1520'\n  secondary-fixed: '#79f6ed'\n  secondary-fixed-dim: '#59dad1'\n  on-secondary-fixed: '#00201e'\n  on-secondary-fixed-variant: '#00504c'\n  tertiary-fixed: '#dde1ff'\n  tertiary-fixed-dim: '#b9c3ff'\n  on-tertiary-fixed: '#001257'\n  on-tertiary-fixed-variant: '#0034c0'\n  background: '#0d1323'\n  on-background: '#dde2f9'\n  surface-variant: '#2f3446'\ntypography:\n  headline-xl:\n    fontFamily: DM Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  body-lg:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  body-sm:\n    fontFamily: DM Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  mono-label:\n    fontFamily: IBM Plex Mono\n    fontSize: 13px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  mono-data:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  container-padding: 24px\n  gutter: 16px\n  stack-sm: 8px\n  stack-md: 16px\n  stack-lg: 24px\n---\n\n## Brand & Style\n\nThe design system is engineered for **VaultForge**, a premium cloud storage platform tailored for the Turkish market. The brand personality is one of \"Fortified Intelligence\"—combining the impenetrable nature of a physical vault with the sophisticated fluidity of cloud synchronization.\n\nThe visual direction follows a **Modern Glassmorphism** aesthetic, utilizing deep layering and high-density layouts to project technical competence and security. The interface avoids standard SaaS fluff, favoring a high-contrast, data-dense environment that feels like a high-end command center. Every element is designed to evoke a sense of precision, reliability, and \"Kasa\" (Vault) security.\n\n## Colors\n\nThis design system utilizes a dark-first palette to create a high-focus environment.\n\n- **Background (Obsidian):** `#0C1222` serves as the foundation for the entire workspace.\n- **Surface (Deep Slate):** `#162032` is used for containers, cards, and navigation bars, often with varying levels of opacity for glassmorphism.\n- **Primary (Coral Rose):** `#FF6B6B` is reserved for high-priority actions, data sync indicators, and subtle glow effects.\n- **Security/Success (Sea Teal):** `#20B2AA` indicates \"Güvenli\" (Secure) states, encryption status, and successful transfers.\n- **Functional Accents:** Low-opacity white (#FFFFFF at 5-10%) is used for borders and dividers to maintain crispness without heavy visual weight.\n\n## Typography\n\nThe typography strategy balances modern approachability with technical rigor.\n\n- **Headings & UI Labels:** DM Sans provides a clean, geometric feel that remains legible in high-density Turkish text strings.\n- **Technical Metrics:** IBM Plex Mono is used for all \"Veri\" (Data) displays, file sizes, encryption keys, and timestamp metrics to emphasize precision.\n- **Text Alignment:** Favor left-aligned layouts for technical data readability. Use uppercase for `mono-label` roles to create a \"Dashboard\" feel.\n\n## Layout & Spacing\n\nThis design system employs a **12-column fluid grid** for desktop layouts to accommodate high-density information displays.\n\n- **Grid Logic:** Use a 12-column structure with 16px gutters. For the \"Dosya\" (File) explorer, use a sidebar spanning 2 columns and a main stage spanning 10 columns.\n- **Padding:** A standard `p-6` (24px) is the default for internal card padding and container margins. \n- **Density:** On desktop, use tight vertical spacing (8px-12px) between list items to maximize the information visible above the fold.\n- **Mobile Reflow:** On mobile, the 12-column grid collapses to a single-column layout with 16px side margins. Tab bars replace sidebars for navigation.\n\n## Elevation & Depth\n\nElevation is achieved through **Glassmorphism and Layered Opacity** rather than traditional drop shadows.\n\n- **Base Layer:** Obsidian background (#0C1222).\n- **Surface Layer:** Deep Slate (#162032) with 80% opacity and a `20px` backdrop-blur.\n- **Borders:** Every surface must have a `1px` solid border using `rgba(255, 255, 255, 0.1)` to define edges against the dark background.\n- **Glow Effects:** Use a soft Coral Rose glow (`box-shadow: 0 0 20px rgba(255, 107, 107, 0.15)`) for active states or highlighted \"Kasa\" items.\n- **Interactive Depth:** When hovered, surfaces should increase in opacity to 95% and the border should brighten to `rgba(255, 255, 255, 0.2)`.\n\n## Shapes\n\nThe shape language is structured and professional.\n\n- **Primary Radius:** `12px` (rounded-xl) is applied to all cards, modals, and primary containers.\n- **Secondary Radius:** `8px` is used for inner elements like input fields and smaller buttons.\n- **Interactive Elements:** Buttons and tags maintain the 8px radius to feel \"precise\" rather than \"bubbly.\"\n- **Icons:** Use linear, 2px stroke icons to match the crisp border aesthetic.\n\n## Components\n\n### Buttons\n- **Primary (Ana İşlem):** Coral Rose background with white text. High contrast, sharp 8px corners.\n- **Secondary (İkincil):** Transparent background with a 1px Sea Teal border. \n- **Ghost:** White text with 10% white background hover state. Use `duration-200` for all transitions.\n\n### Cards (Kasa Kartları)\n- Apply the glassmorphism treatment: Deep Slate at 80% opacity, 20px blur, and a 1px subtle border. \n- Padding must be exactly 24px (p-6).\n\n### Inputs (Giriş Alanları)\n- Background: `#0C1222` (darker than the card surface).\n- Border: 1px `rgba(255, 255, 255, 0.1)`.\n- Active State: Border changes to Sea Teal to signify \"Safe for input.\"\n- Labels: Use `mono-label` typography in Turkish (e.g., 'Kullanıcı Adı').\n\n### Lists & Data Tables\n- High-density rows (48px height).\n- Use Sea Teal for \"Paylaşıldı\" (Shared) status and Coral Rose for \"Kilitli\" (Locked) or \"Uyarı\" (Alert) states.\n- Hover state: `bg-white/5` with a `duration-200` transition.\n\n### Status Indicators\n- **Security Shield:** A recurring motif using Sea Teal with a subtle outer glow to represent the \"VaultForge Intelligence\" encryption.",
+                      "font": "DM_SANS",
+                      "headlineFont": "DM_SANS",
+                      "headlineFontFamily": "Dm Sans",
+                      "labelFontFamily": "ibmPlexMono",
+                      "namedColors": {
+                        "background": "#0d1323",
+                        "error": "#ffb4ab",
+                        "error_container": "#93000a",
+                        "inverse_on_surface": "#2a3041",
+                        "inverse_primary": "#ae2f34",
+                        "inverse_surface": "#dde2f9",
+                        "on_background": "#dde2f9",
+                        "on_error": "#690005",
+                        "on_error_container": "#ffdad6",
+                        "on_primary": "#68000f",
+                        "on_primary_container": "#6d0010",
+                        "on_primary_fixed": "#410006",
+                        "on_primary_fixed_variant": "#8c1520",
+                        "on_secondary": "#003734",
+                        "on_secondary_container": "#003532",
+                        "on_secondary_fixed": "#00201e",
+                        "on_secondary_fixed_variant": "#00504c",
+                        "on_surface": "#dde2f9",
+                        "on_surface_variant": "#e0bfbd",
+                        "on_tertiary": "#00228a",
+                        "on_tertiary_container": "#002490",
+                        "on_tertiary_fixed": "#001257",
+                        "on_tertiary_fixed_variant": "#0034c0",
+                        "outline": "#a78a88",
+                        "outline_variant": "#584140",
+                        "primary": "#ffb3b0",
+                        "primary_container": "#ff6b6b",
+                        "primary_fixed": "#ffdad8",
+                        "primary_fixed_dim": "#ffb3b0",
+                        "secondary": "#59dad1",
+                        "secondary_container": "#00a8a0",
+                        "secondary_fixed": "#79f6ed",
+                        "secondary_fixed_dim": "#59dad1",
+                        "surface": "#0d1323",
+                        "surface_bright": "#33394a",
+                        "surface_container": "#191f30",
+                        "surface_container_high": "#242a3b",
+                        "surface_container_highest": "#2f3446",
+                        "surface_container_low": "#151b2b",
+                        "surface_container_lowest": "#080e1d",
+                        "surface_dim": "#0d1323",
+                        "surface_tint": "#ffb3b0",
+                        "surface_variant": "#2f3446",
+                        "tertiary": "#b9c3ff",
+                        "tertiary_container": "#7e94ff",
+                        "tertiary_fixed": "#dde1ff",
+                        "tertiary_fixed_dim": "#b9c3ff"
+                      },
+                      "overrideNeutralColor": "#0c1222",
+                      "overridePrimaryColor": "#ff6b6b",
+                      "overrideSecondaryColor": "#20b2aa",
+                      "overrideTertiaryColor": "#4f6ef7",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "container-padding": "24px",
+                        "gutter": "16px",
+                        "stack-lg": "24px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "18px",
+                          "fontWeight": "400",
+                          "lineHeight": "28px"
+                        },
+                        "body-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "16px",
+                          "fontWeight": "400",
+                          "lineHeight": "24px"
+                        },
+                        "body-sm": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "14px",
+                          "fontWeight": "400",
+                          "lineHeight": "20px"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "32px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "40px"
+                        },
+                        "headline-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "24px",
+                          "fontWeight": "600",
+                          "lineHeight": "32px"
+                        },
+                        "headline-xl": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "40px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "48px"
+                        },
+                        "mono-data": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "14px",
+                          "fontWeight": "400",
+                          "lineHeight": "20px"
+                        },
+                        "mono-label": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "13px",
+                          "fontWeight": "500",
+                          "letterSpacing": "0.05em",
+                          "lineHeight": "16px"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/b71c10c6a52e4699b744fcf581893d85",
+                  "version": "1"
+                },
+                "deviceType": "DESKTOP",
+                "generatedBy": "figaro_agent",
+                "height": "2048",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzA0ZDAyZjQwNTFmYjRhZWFiMGMzMjU4NzBiZGIxNGZhEgsSBxCX08aC_BwYAZIBIwoKcHJvamVjdF9pZBIVQhM2NzA0ODcxNDg4NjczNzQwNzMz&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/6704871488673740733/files/fa2b575bc4564bb7ac08353159ee7d0f"
+                },
+                "id": "dd3d57673a33483e9312e7cf0f104a2b",
+                "name": "projects/6704871488673740733/screens/dd3d57673a33483e9312e7cf0f104a2b",
+                "prompt": "PAGE 3 — TEAM & SETTINGS PANEL:\n- User Management: A grid-cols-12 table of team members with granular permission toggles and billing status.\n- API Key Matrix: Section for generating and revoking security keys with 'Access Overload' warnings.\n- Billing & Plan: Visualization of the current tier (Enterprise) and usage metrics.\n- Style: Deep Slate cards with p-6 padding and rounded-xl corners. \n- Copy: Turkish (e.g., 'Ekip Yönetimi', 'API Anahtarları', 'Faturalandırma').",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLuVj6qaJ4BPPWhLXfOwCqP-t9hE4y42P5q3sDtF1QEtlr6oNYtXQUz59w7bu7PC7QHq3POcHHez5c93zvdnSCTAna_TKvoQmCpirHbt8-b1VwZg521X2-cM-VHbvxvkHCaHDpl69iPWjY_VbqCP4m7UteluZUnAFCeJWaWPjMmn_JtIgNGSmBaHGJK32GZkCIXMonxgvW18ZWvD5YJgwqc7fwn9huU3Ryy4DrJPtTO-LkvJPTagQivUGg",
+                  "name": "projects/6704871488673740733/files/92593f49fe1f4c64809cf576334267aa"
+                },
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "DARK",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#ff6b6b",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#0d1323",
+                    "error": "#ffb4ab",
+                    "error_container": "#93000a",
+                    "inverse_on_surface": "#2a3041",
+                    "inverse_primary": "#ae2f34",
+                    "inverse_surface": "#dde2f9",
+                    "on_background": "#dde2f9",
+                    "on_error": "#690005",
+                    "on_error_container": "#ffdad6",
+                    "on_primary": "#68000f",
+                    "on_primary_container": "#6d0010",
+                    "on_primary_fixed": "#410006",
+                    "on_primary_fixed_variant": "#8c1520",
+                    "on_secondary": "#003734",
+                    "on_secondary_container": "#003532",
+                    "on_secondary_fixed": "#00201e",
+                    "on_secondary_fixed_variant": "#00504c",
+                    "on_surface": "#dde2f9",
+                    "on_surface_variant": "#e0bfbd",
+                    "on_tertiary": "#00228a",
+                    "on_tertiary_container": "#002490",
+                    "on_tertiary_fixed": "#001257",
+                    "on_tertiary_fixed_variant": "#0034c0",
+                    "outline": "#a78a88",
+                    "outline_variant": "#584140",
+                    "primary": "#ffb3b0",
+                    "primary_container": "#ff6b6b",
+                    "primary_fixed": "#ffdad8",
+                    "primary_fixed_dim": "#ffb3b0",
+                    "secondary": "#59dad1",
+                    "secondary_container": "#00a8a0",
+                    "secondary_fixed": "#79f6ed",
+                    "secondary_fixed_dim": "#59dad1",
+                    "surface": "#0d1323",
+                    "surface_bright": "#33394a",
+                    "surface_container": "#191f30",
+                    "surface_container_high": "#242a3b",
+                    "surface_container_highest": "#2f3446",
+                    "surface_container_low": "#151b2b",
+                    "surface_container_lowest": "#080e1d",
+                    "surface_dim": "#0d1323",
+                    "surface_tint": "#ffb3b0",
+                    "surface_variant": "#2f3446",
+                    "tertiary": "#b9c3ff",
+                    "tertiary_container": "#7e94ff",
+                    "tertiary_fixed": "#dde1ff",
+                    "tertiary_fixed_dim": "#b9c3ff"
+                  },
+                  "overrideNeutralColor": "#0c1222",
+                  "overridePrimaryColor": "#ff6b6b",
+                  "overrideSecondaryColor": "#20b2aa",
+                  "overrideTertiaryColor": "#4f6ef7",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "container-padding": "24px",
+                    "gutter": "16px",
+                    "stack-lg": "24px",
+                    "stack-md": "16px",
+                    "stack-sm": "8px"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "18px",
+                      "fontWeight": "400",
+                      "lineHeight": "28px"
+                    },
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "16px",
+                      "fontWeight": "400",
+                      "lineHeight": "24px"
+                    },
+                    "body-sm": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "32px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "40px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "600",
+                      "lineHeight": "32px"
+                    },
+                    "headline-xl": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "40px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "48px"
+                    },
+                    "mono-data": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "lineHeight": "20px"
+                    },
+                    "mono-label": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "13px",
+                      "fontWeight": "500",
+                      "letterSpacing": "0.05em",
+                      "lineHeight": "16px"
+                    }
+                  }
+                },
+                "title": "VaultForge Settings & Team",
+                "width": "2560"
+              }
+            ],
+            "theme": {}
+          }
+        },
+        {
+          "text": "I've designed the **VaultForge Intelligence** platform—a premium, high-security Turkish cloud storage system. The design is built on an **Obsidian (#0C1222)** and **Deep Slate (#162032)** foundation, punctuated by **Coral Rose (#FF6B6B)** glow accents and **Sea Teal (#20B2AA)** security indicators.\n\n### Core Screens Produced:\n1.  **Main Workspace (VaultForge Workspace)**: Features the central file vault with high-density data rows, a sync conflict inbox with collision chips, and the 'Sürüm Denetçisi' (Version Inspector) drawer for resolving file collisions.\n2.  **Metrics Dashboard (VaultForge Analytics Dashboard)**: Anchored by a grid-cols-12 **Permission Exposure Heatmap**, showing risk levels from Coral Rose (High Risk) to Sea Teal (Safe). It includes 'Over-share' score trend lines and a **Share Cascade Radar** for visualizing revocation impacts.\n3.  **Team & Settings (VaultForge Settings & Team)**: A high-fidelity user management portal and API key matrix with enterprise-grade controls, precise **p-6 padding**, and **rounded-xl cards**.\n\n### Design Rationale:\n-   **Security-First Aesthetic**: Unlike collaborative canvases that lean toward navy/amber, this design uses 'Obsidian' to evoke a physical vault, with technical data rendered in **IBM Plex Mono** for high-density legibility.\n-   **Intelligent Feedback**: Coral Rose is used strategically for 'Access Overload' warnings and risk hotspots, while Sea Teal validates security and sync health.\n-   **Turkish-First UI**: All labels, from 'Kasa Merkezi' to 'Erişim Analizi', prioritize Turkish engineering teams.\n\nWould you like to explore the **Share Cascade Radar** in more detail, or perhaps refine the **Auto-Merge Rule Engine** interface?"
+        },
+        {
+          "suggestion": "Add motion to the Permission Heatmap hover states"
+        },
+        {
+          "suggestion": "Refine the Share Cascade Radar visualization"
+        },
+        {
+          "suggestion": "Design the Enterprise Billing & Storage usage section"
+        }
+      ],
+      "projectId": "6704871488673740733",
+      "sessionId": "10362853815790909355"
+    }
+  }
+}
